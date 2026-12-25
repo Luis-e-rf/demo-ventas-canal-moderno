@@ -1,0 +1,61 @@
+==============================================================================
+MODELO SQL — DEMO SINTÉTICA
+==============================================================================
+
+[1] Ejecutando scripts SQL
+  -> 01_consolidacion.sql
+  -> 02_vista_agrupada.sql
+  -> 03_vista_canal_moderno.sql
+  -> 04_kpis_y_analisis.sql
+
+[2] Validaciones de cuadre
+  fact_ventas:                    67,794 filas |   126,887,300,800.86 COP
+  vw_ventas_agrupadas:            64,970 filas |   126,887,300,800.86 COP
+  vw_ventas_canal_moderno:        16,843 filas |    13,600,000,000.00 COP
+  Diferencia consolidado:      0.00
+  Participación Canal Moderno: 10.72%
+
+[3] Exportando vistas para análisis / Excel
+  dim_fecha                                   61 filas
+  dim_material                               216 filas
+  dim_cliente                              2,486 filas
+  dim_canal                                    3 filas
+  dim_marketing                               16 filas
+  vw_ventas_agrupadas                     64,970 filas
+  vw_ventas_canal_moderno                 16,843 filas
+  vw_ventas_canal_moderno_detalle         18,026 filas
+  vw_kpi_general                               1 filas
+  vw_marketing_resumen                        16 filas
+  vw_cadenas_moderno                          11 filas
+  vw_clientes_moderno                        286 filas
+  vw_productos_moderno                       135 filas
+  vw_categorias_moderno                       11 filas
+  vw_marcas_moderno                           56 filas
+  vw_dias_semana_moderno                       7 filas
+  vw_diario_moderno                           61 filas
+  vw_cliente_material_moderno              4,380 filas
+  vw_cadena_categoria_moderno                111 filas
+  vw_dia_categoria_moderno                    77 filas
+
+[4] KPIs generales
+  filas                                     67,794.00
+  clientes                                   2,486.00
+  cadenas                                       26.00
+  skus                                         216.00
+  dias                                          61.00
+  ventas_total                     126,887,300,800.86
+  ventas_junio                      65,368,763,921.33
+  ventas_julio                      61,518,536,879.53
+  ventas_moderno                    13,600,000,000.00
+  moderno_junio                      6,863,720,211.68
+  moderno_julio                      6,736,279,788.32
+  clientes_moderno                             286.00
+  skus_moderno                                 135.00
+  share_moderno_pct                             10.72
+  var_total_pct                                 -5.89
+  var_moderno_pct                               -1.86
+  venta_promedio_cliente_dia               779,548.32
+
+Base creada: data\demo\ventas_demo.duckdb
+RESULTADO: MODELO SQL OK
+==============================================================================

@@ -1,0 +1,194 @@
+/// Detalle de ventas netas del Canal Moderno (Marketing T02), junio y julio 2024.
+table Ventas
+	lineageTag: a446543b-27b1-48de-9c84-113f6df7a121
+
+	/// Ventas netas del Canal Moderno (incluye notas crédito).
+	measure 'Ventas Netas' = SUM ( Ventas[ventas_netas] )
+		formatString: $ #,##0
+		displayFolder: 01 KPIs
+		lineageTag: 5cc2acf5-4dbf-48e5-98f1-258cbbc40a58
+
+	measure 'Ventas Junio' = CALCULATE ( [Ventas Netas], Calendario[mes_num] = 6 )
+		formatString: $ #,##0
+		displayFolder: 01 KPIs
+		lineageTag: ce35d68e-e0fa-44f5-a0c4-e3651ecd78d7
+
+	measure 'Ventas Julio' = CALCULATE ( [Ventas Netas], Calendario[mes_num] = 7 )
+		formatString: $ #,##0
+		displayFolder: 01 KPIs
+		lineageTag: 83539bf1-845c-4401-8338-a2ee59016155
+
+	measure 'Var % vs Junio' = DIVIDE ( [Ventas Julio] - [Ventas Junio], [Ventas Junio] )
+		formatString: 0.0%
+		displayFolder: 01 KPIs
+		lineageTag: e1b035cd-e134-47fc-927f-ab5f140c4f17
+
+	measure 'Clientes Activos' = DISTINCTCOUNT ( Ventas[cliente_cod] )
+		formatString: #,##0
+		displayFolder: 01 KPIs
+		lineageTag: 797314f0-3e36-4c0a-ade2-a6aad6be0026
+
+	measure SKUs = DISTINCTCOUNT ( Ventas[material_cod] )
+		formatString: #,##0
+		displayFolder: 01 KPIs
+		lineageTag: 7fe9ba23-8560-42ce-8cdb-40332d72d86a
+
+	measure 'Ticket Promedio Cliente' = DIVIDE ( [Ventas Netas], [Clientes Activos] )
+		formatString: $ #,##0
+		displayFolder: 01 KPIs
+		lineageTag: 73677d8a-ec8e-40f4-9502-da0d9596c23a
+
+	measure 'Ventas Brutas' = CALCULATE ( [Ventas Netas], Ventas[ventas_netas] > 0 )
+		formatString: $ #,##0
+		displayFolder: 02 Calidad
+		lineageTag: d1629c82-83c3-488c-a662-036b9b87470f
+
+	measure Devoluciones = CALCULATE ( [Ventas Netas], Ventas[ventas_netas] < 0 )
+		formatString: $ #,##0
+		displayFolder: 02 Calidad
+		lineageTag: 8e36961b-a74a-4649-a907-deb7f21a9b3f
+
+	measure 'Tasa Devolución' = DIVIDE ( - [Devoluciones], [Ventas Brutas] )
+		formatString: 0.00%
+		displayFolder: 02 Calidad
+		lineageTag: afce4755-dfce-426c-a376-fc4f913da17f
+
+	measure 'Ventas sin Cadena Demo 02' = CALCULATE ( [Ventas Netas], FILTER ( ALL ( Cadenas ), Cadenas[nombre_comercial] <> "CADENA DEMO 02" ) )
+		formatString: $ #,##0
+		displayFolder: 03 Análisis
+		lineageTag: 79f8e8f0-ed12-4593-bbde-a481151f24d0
+
+	measure 'Participación Compañía' =
+			VAR Mes = SELECTEDVALUE ( Calendario[mes_num] )
+			RETURN
+			    DIVIDE (
+			        [Ventas Netas],
+			        SWITCH (
+			            Mes,
+			            6, SUM ( Compania[ventas_junio] ),
+			            7, SUM ( Compania[ventas_julio] ),
+			            SUM ( Compania[ventas_total] )
+			        )
+			    )
+		formatString: 0.00%
+		displayFolder: 03 Análisis
+		lineageTag: e2ec7f4f-075c-4708-af3f-b5ce97504d05
+
+	/// Tarjeta: ventas netas sin abreviaturas.
+	measure 'Ventas del canal' = "$" & FORMAT ( [Ventas Netas], "#,##0", "es-CO" )
+		displayFolder: 04 Presentación
+		lineageTag: 4233f53c-f6fe-4bac-9c48-7545b7fa5294
+
+	column fecha
+		dataType: dateTime
+		lineageTag: 0fc46ebc-5981-49f3-917f-9df48a482101
+		summarizeBy: none
+		sourceColumn: fecha
+
+	column mes_nombre
+		dataType: string
+		lineageTag: b1a296e4-11ad-4453-b9e6-2c28aa3d8b26
+		summarizeBy: none
+		sourceColumn: mes_nombre
+
+	column dia_mes
+		dataType: int64
+		lineageTag: 90ea021f-069d-467b-bf0a-8f7a117b5969
+		summarizeBy: none
+		sourceColumn: dia_mes
+
+	column dia_semana_num
+		dataType: int64
+		lineageTag: a382a1df-4f3d-4f34-93d7-d742d7890629
+		summarizeBy: none
+		sourceColumn: dia_semana_num
+
+	column dia_semana
+		dataType: string
+		lineageTag: 947c6889-efb7-40e3-ae78-52578ea2bb6b
+		summarizeBy: none
+		sourceColumn: dia_semana
+
+	column festivo
+		dataType: boolean
+		lineageTag: a678841d-853f-4b15-a0ce-3d8ea0be5f5c
+		summarizeBy: none
+		sourceColumn: festivo
+
+	column cliente_cod
+		dataType: string
+		lineageTag: 97983e6b-6446-41c2-afd5-79862568aab8
+		summarizeBy: none
+		sourceColumn: cliente_cod
+
+	column cliente
+		dataType: string
+		lineageTag: 45fc3a85-5792-4f0d-b6cb-110aa98d0da2
+		summarizeBy: none
+		sourceColumn: cliente
+
+	column nombre_comercial
+		dataType: string
+		lineageTag: 38aba45b-7e5a-4f9c-aec5-f10e035e31f4
+		summarizeBy: none
+		sourceColumn: nombre_comercial
+
+	column material_cod
+		dataType: string
+		lineageTag: 29ec123e-242e-4a06-aed5-41e2ce5a61cc
+		summarizeBy: none
+		sourceColumn: material_cod
+
+	column material
+		dataType: string
+		lineageTag: ea3612a3-13b1-4dcf-bc21-b2981d485358
+		summarizeBy: none
+		sourceColumn: material
+
+	column categoria
+		dataType: string
+		lineageTag: bc0dc448-4408-4d52-b5fb-5589c5c85baf
+		summarizeBy: none
+		sourceColumn: categoria
+
+	column marca
+		dataType: string
+		lineageTag: e03330f4-6c92-41d0-9c95-24190a99e3a1
+		summarizeBy: none
+		sourceColumn: marca
+
+	column negocio
+		dataType: string
+		lineageTag: 3f4002ef-ad73-4a66-8037-b57c63119726
+		summarizeBy: sum
+		sourceColumn: negocio
+
+	column canal_cod
+		dataType: string
+		lineageTag: 92b6283e-410d-466c-a6d7-9eb8dce44eca
+		summarizeBy: none
+		sourceColumn: canal_cod
+
+	column canal_distribucion
+		dataType: string
+		lineageTag: dadd3bcd-506b-45a9-8eac-693504edc5a2
+		summarizeBy: none
+		sourceColumn: canal_distribucion
+
+	column ventas_netas
+		dataType: int64
+		formatString: 0
+		lineageTag: 3163cf43-77ae-4521-a93b-1888a65a0e54
+		summarizeBy: sum
+		sourceColumn: ventas_netas
+
+	partition Ventas = m
+		mode: import
+		source =
+				let
+				    Origen = Csv.Document(File.Contents(RutaDatos & "/ventas.csv"),[Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Encabezados = Table.PromoteHeaders(Origen, [PromoteAllScalars=true]),
+				    Tipos = Table.TransformColumnTypes(Encabezados,{{"fecha", type datetime},{"dia_mes", Int64.Type},{"dia_semana_num", Int64.Type},{"festivo", type logical},{"ventas_netas", Int64.Type}})
+				in
+				    Tipos
+

@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "VentasCanalModerno"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "6f2b1c4e-8a3d-4b57-9c21-7d5e0a9f3b64"
+  }
+}

@@ -1,0 +1,75 @@
+/// Dimensión de fecha del periodo, con marca de festivos.
+table Calendario
+	lineageTag: c8ec8d1f-871f-4baf-b3f2-87816f0b00d9
+
+	column fecha
+		dataType: dateTime
+		lineageTag: 3164e609-e088-4e74-86fb-d59db7d35743
+		summarizeBy: none
+		sourceColumn: fecha
+
+	column anio
+		dataType: int64
+		lineageTag: 13119675-f87a-4d6d-9146-00d54d8bed58
+		summarizeBy: sum
+		sourceColumn: anio
+
+	column mes_num
+		dataType: int64
+		lineageTag: 5d0b2679-3589-49e1-8991-1f05bb8d6fb4
+		summarizeBy: sum
+		sourceColumn: mes_num
+
+	column mes_nombre
+		dataType: string
+		lineageTag: 9bfca137-6f3f-4d8b-857e-38df5cba5fa5
+		summarizeBy: none
+		sourceColumn: mes_nombre
+
+	column dia_mes
+		dataType: int64
+		lineageTag: f86d1a88-add7-436f-b183-fd7c6c62f93b
+		summarizeBy: sum
+		sourceColumn: dia_mes
+
+	column dia_semana_num
+		dataType: int64
+		lineageTag: 02db725b-7fb0-4d93-b05a-426148f14582
+		summarizeBy: sum
+		sourceColumn: dia_semana_num
+
+	column dia_semana
+		dataType: string
+		lineageTag: fc8e8275-7605-4ffe-a332-14471c428fa0
+		summarizeBy: none
+		sourceColumn: dia_semana
+		sortByColumn: dia_semana_num
+
+	column semana_iso
+		dataType: int64
+		lineageTag: 71dcbec5-966e-41c9-9e44-8579c9fec488
+		summarizeBy: sum
+		sourceColumn: semana_iso
+
+	column festivo
+		dataType: boolean
+		lineageTag: 91cba4ec-d9ea-4bf1-a336-92e68fc28481
+		summarizeBy: none
+		sourceColumn: festivo
+
+	column festivo_nombre
+		dataType: string
+		lineageTag: 500d393c-1e5b-4fd6-a6c0-3f06fa4f8803
+		summarizeBy: none
+		sourceColumn: festivo_nombre
+
+	partition Calendario = m
+		mode: import
+		source =
+				let
+				    Origen = Csv.Document(File.Contents(RutaDatos & "/calendario.csv"),[Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Encabezados = Table.PromoteHeaders(Origen, [PromoteAllScalars=true]),
+				    Tipos = Table.TransformColumnTypes(Encabezados,{{"fecha", type datetime},{"anio", Int64.Type},{"mes_num", Int64.Type},{"dia_mes", Int64.Type},{"dia_semana_num", Int64.Type},{"semana_iso", Int64.Type},{"festivo", type logical}})
+				in
+				    Tipos
+

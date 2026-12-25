@@ -1,0 +1,57 @@
+==============================================================================
+ANÁLISIS — CANAL MODERNO
+==============================================================================
+  analisis_cadenas                   11 filas -> analisis_cadenas.csv
+  analisis_clientes                 286 filas -> analisis_clientes.csv
+  analisis_productos                135 filas -> analisis_productos.csv
+  analisis_categorias                11 filas -> analisis_categorias.csv
+  analisis_marcas                    56 filas -> analisis_marcas.csv
+  analisis_dias                       7 filas -> analisis_dias.csv
+  analisis_diario                    61 filas -> analisis_diario.csv
+  analisis_devoluciones              11 filas -> analisis_devoluciones.csv
+
+------------------------------------------------------------------------------
+HALLAZGOS PRINCIPALES
+------------------------------------------------------------------------------
+Compañía:            126,887,300,801 COP | Var -5.89%
+Canal Moderno:       13,600,000,000 COP | 10.72% del total | Var -1.86%
+Concentración:       Top1 29.4% | Top2 55.2% | Top3 73.4% | HHI 2,018
+Pareto SKUs:         21 SKUs explican el 80% | Top10 = 63.0%
+Clientes:            120 activos | 10 nuevos | 13 perdidos
+Devoluciones:        -184,827,148 COP (1.34% del bruto)
+
+Top 8 cadenas:
+nombre_comercial    ventas_total  var_pct  share_pct  puntos  skus   cuadrante
+  CADENA DEMO 01 3,998,400,000.0      3.2       29.4      20   130    Proteger
+  CADENA DEMO 02 3,508,800,000.0      6.8       25.8       7    94    Proteger
+  CADENA DEMO 03 2,475,200,000.0    -21.5       18.2     108   133   Recuperar
+  CADENA DEMO 04 1,237,600,000.0     11.0        9.1      18   102    Proteger
+  CADENA DEMO 05   870,400,000.0    -23.5        6.4       4    71   Recuperar
+  CADENA DEMO 06   666,400,000.0      3.0        4.9      24    96    Proteger
+  CADENA DEMO 07   299,200,000.0     12.5        2.2      72    53 Desarrollar
+  CADENA DEMO 08   204,000,000.0      7.5        1.5       2    24 Desarrollar
+
+Top 12 oportunidades (clientes activos):
+           cliente nombre_comercial  ventas_total  var_pct  oportunidad_estimada                accion_sugerida
+ PUNTO DEMO 02 002   CADENA DEMO 02 1,622,067,475       10           361,008,920  Aumentar frecuencia de pedido
+ PUNTO DEMO 01 007   CADENA DEMO 01   429,514,569        7           151,990,059  Aumentar frecuencia de pedido
+PLATAFORMA DEMO 03   CADENA DEMO 03   939,677,557      -28           150,033,375 Plan de recuperación comercial
+    CENTRO DEMO 05   CADENA DEMO 05   853,910,295      -21            99,399,247 Plan de recuperación comercial
+ PUNTO DEMO 04 003   CADENA DEMO 04    97,720,050        4            89,169,546  Aumentar frecuencia de pedido
+ PUNTO DEMO 01 010   CADENA DEMO 01   556,542,642       -2            74,845,539                Ampliar surtido
+ PUNTO DEMO 01 009   CADENA DEMO 01   313,295,349        5            55,945,598                Ampliar surtido
+ PUNTO DEMO 01 005   CADENA DEMO 01   153,307,371       11            41,275,062                Ampliar surtido
+ PUNTO DEMO 03 033   CADENA DEMO 03   268,351,010      -26            39,382,928 Plan de recuperación comercial
+ PUNTO DEMO 06 019   CADENA DEMO 06    84,101,488       12            38,546,515                Ampliar surtido
+ PUNTO DEMO 06 014   CADENA DEMO 06    63,200,458       -5            30,489,757                Ampliar surtido
+ PUNTO DEMO 01 011   CADENA DEMO 01   195,373,164        1            29,305,975  Aumentar frecuencia de pedido
+
+Días de la semana:
+dia_semana  ventas_total  promedio_no_festivo  share_pct  ventas_ex_c2  promedio_ex_c2
+     Lunes 1,239,315,152          122,552,335          9   605,361,077     100,893,513
+    Martes 2,313,547,227          257,060,803         17 2,312,866,579     256,985,175
+ Miércoles 2,193,711,709          243,745,745         16 2,143,851,418     238,205,713
+    Jueves 1,622,833,958          202,854,245         12 1,385,211,211     173,151,401
+   Viernes 4,290,468,673          536,308,584         32 2,090,388,692     261,298,586
+    Sábado 1,458,386,852          177,850,483         11   810,116,128     101,264,516
+   Domingo   481,736,430           53,526,270          4   203,814,797      22,646,089

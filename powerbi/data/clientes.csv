@@ -1,0 +1,287 @@
+﻿cliente_cod,cliente,nombre_comercial,estado,prioridad,dias_activos,skus,ventas_total,oportunidad_estimada,accion_sugerida
+5000022,PUNTO DEMO 02 002,CADENA DEMO 02,Activo,Alta,8,41,1622067478,361008920,Aumentar frecuencia de pedido
+5000007,PUNTO DEMO 01 007,CADENA DEMO 01,Activo,Alta,9,46,429514569,151990059,Aumentar frecuencia de pedido
+5000028,PLATAFORMA DEMO 03,CADENA DEMO 03,Activo,Alta,22,82,939677557,150033375,Plan de recuperación comercial
+5000154,CENTRO DEMO 05,CADENA DEMO 05,Activo,Alta,17,50,853910295,99399247,Plan de recuperación comercial
+5000138,PUNTO DEMO 04 003,CADENA DEMO 04,Activo,Alta,5,24,97720050,89169546,Aumentar frecuencia de pedido
+5000010,PUNTO DEMO 01 010,CADENA DEMO 01,Activo,Alta,13,44,556542642,74845539,Ampliar surtido
+5000009,PUNTO DEMO 01 009,CADENA DEMO 01,Activo,Alta,12,42,313295349,55945598,Ampliar surtido
+5000005,PUNTO DEMO 01 005,CADENA DEMO 01,Activo,Alta,16,39,153307371,41275062,Ampliar surtido
+5000060,PUNTO DEMO 03 033,CADENA DEMO 03,Activo,Alta,11,49,268351010,39382928,Plan de recuperación comercial
+5000176,PUNTO DEMO 06 019,CADENA DEMO 06,Activo,Alta,8,12,84101488,38546515,Ampliar surtido
+5000171,PUNTO DEMO 06 014,CADENA DEMO 06,Activo,Media,8,12,63200458,30489757,Ampliar surtido
+5000011,PUNTO DEMO 01 011,CADENA DEMO 01,Activo,Media,10,57,195373164,29305975,Aumentar frecuencia de pedido
+5000006,PUNTO DEMO 01 006,CADENA DEMO 01,Activo,Media,11,59,306567476,26499808,Monitorear
+5000255,PUNTO DEMO 08 002,CADENA DEMO 08,Activo,Media,8,12,69685006,24680106,Monitorear
+5000149,PUNTO DEMO 04 014,CADENA DEMO 04,Activo,Media,10,28,178886581,22360823,Ampliar surtido
+5000037,PUNTO DEMO 03 010,CADENA DEMO 03,Activo,Media,14,9,32832718,21869351,Monitorear
+5000029,PUNTO DEMO 03 002,CADENA DEMO 03,Activo,Media,9,18,77990366,21186610,Monitorear
+5000175,PUNTO DEMO 06 018,CADENA DEMO 06,Activo,Media,7,15,74809709,19612847,Monitorear
+5000046,PUNTO DEMO 03 019,CADENA DEMO 03,Activo,Media,8,22,48248070,17214239,Monitorear
+5000160,PUNTO DEMO 06 003,CADENA DEMO 06,Activo,Media,6,12,20778974,14718440,Monitorear
+5000145,PUNTO DEMO 04 010,CADENA DEMO 04,Activo,Media,6,33,41452630,13817543,Monitorear
+5000144,PUNTO DEMO 04 009,CADENA DEMO 04,Activo,Media,6,32,36100965,12033655,Monitorear
+5000139,PUNTO DEMO 04 004,CADENA DEMO 04,Activo,Media,6,32,34716604,11572201,Monitorear
+5000137,PUNTO DEMO 04 002,CADENA DEMO 04,Activo,Media,8,25,43216462,11236280,Monitorear
+5000259,PUNTO DEMO 09 004,CADENA DEMO 09,Activo,Media,6,9,10621767,9160252,Monitorear
+5000050,PUNTO DEMO 03 023,CADENA DEMO 03,Activo,Baja,13,12,36005083,8589369,Monitorear
+5000177,PUNTO DEMO 06 020,CADENA DEMO 06,Activo,Baja,7,12,15904877,8433442,Monitorear
+5000049,PUNTO DEMO 03 022,CADENA DEMO 03,Activo,Baja,7,41,15219512,8309277,Monitorear
+5000142,PUNTO DEMO 04 007,CADENA DEMO 04,Activo,Baja,8,25,29570849,7688421,Monitorear
+5000173,PUNTO DEMO 06 016,CADENA DEMO 06,Activo,Baja,8,13,20879578,7227546,Monitorear
+5000147,PUNTO DEMO 04 012,CADENA DEMO 04,Activo,Baja,9,26,32017334,6772898,Monitorear
+5000002,PUNTO DEMO 01 002,CADENA DEMO 01,Activo,Baja,14,82,230526655,6680697,Monitorear
+5000055,PUNTO DEMO 03 028,CADENA DEMO 03,Activo,Baja,10,24,95581458,6571211,Monitorear
+5000158,PUNTO DEMO 06 001,CADENA DEMO 06,Activo,Baja,7,17,65074107,6562095,Monitorear
+5000047,PUNTO DEMO 03 020,CADENA DEMO 03,Activo,Baja,10,31,96056131,6447205,Monitorear
+5000167,PUNTO DEMO 06 010,CADENA DEMO 06,Activo,Baja,7,23,85345114,6096080,Monitorear
+5000056,PUNTO DEMO 03 029,CADENA DEMO 03,Activo,Baja,13,41,54045265,5590361,Monitorear
+5000032,PUNTO DEMO 03 005,CADENA DEMO 03,Activo,Baja,12,11,13523871,4851054,Monitorear
+5000257,PUNTO DEMO 09 002,CADENA DEMO 09,Activo,Baja,9,14,41936578,4632280,Monitorear
+5000172,PUNTO DEMO 06 015,CADENA DEMO 06,Activo,Baja,7,15,14630302,3845944,Monitorear
+5000063,PUNTO DEMO 03 036,CADENA DEMO 03,Activo,Baja,11,11,12052972,3794267,Monitorear
+5000053,PUNTO DEMO 03 026,CADENA DEMO 03,Activo,Baja,12,19,32826927,3650229,Monitorear
+5000074,PUNTO DEMO 03 047,CADENA DEMO 03,Activo,Baja,13,40,33469249,3502772,Monitorear
+5000170,PUNTO DEMO 06 013,CADENA DEMO 06,Activo,Baja,7,28,38868514,3382852,Monitorear
+5000075,PUNTO DEMO 03 048,CADENA DEMO 03,Activo,Baja,9,18,13871765,3256956,Monitorear
+5000263,PUNTO DEMO 09 008,CADENA DEMO 09,Activo,Baja,9,12,12735016,3183754,Monitorear
+5000064,PUNTO DEMO 03 037,CADENA DEMO 03,Activo,Baja,10,13,12357514,3126528,Monitorear
+5000044,PUNTO DEMO 03 017,CADENA DEMO 03,Activo,Baja,15,23,48463253,3067095,Monitorear
+5000057,PUNTO DEMO 03 030,CADENA DEMO 03,Activo,Baja,11,28,49427056,3013392,Monitorear
+5000072,PUNTO DEMO 03 045,CADENA DEMO 03,Activo,Baja,9,30,10892284,2850165,Monitorear
+5000058,PUNTO DEMO 03 031,CADENA DEMO 03,Activo,Baja,16,20,24553501,2640301,Monitorear
+5000041,PUNTO DEMO 03 014,CADENA DEMO 03,Activo,Baja,10,31,34358168,2541064,Monitorear
+5000068,PUNTO DEMO 03 041,CADENA DEMO 03,Activo,Baja,9,26,13908942,2473606,Monitorear
+5000067,PUNTO DEMO 03 040,CADENA DEMO 03,Activo,Baja,11,33,15050481,2415202,Monitorear
+5000065,PUNTO DEMO 03 038,CADENA DEMO 03,Activo,Baja,12,16,25423097,2297094,Monitorear
+5000062,PUNTO DEMO 03 035,CADENA DEMO 03,Activo,Baja,10,32,63295352,2127546,Monitorear
+5000038,PUNTO DEMO 03 011,CADENA DEMO 03,Activo,Baja,12,25,12083026,1999038,Monitorear
+5000033,PUNTO DEMO 03 006,CADENA DEMO 03,Activo,Baja,13,44,14563714,1977226,Monitorear
+5000071,PUNTO DEMO 03 044,CADENA DEMO 03,Activo,Baja,12,18,13652202,1965059,Monitorear
+5000054,PUNTO DEMO 03 027,CADENA DEMO 03,Activo,Baja,10,35,18620209,1786222,Monitorear
+5000039,PUNTO DEMO 03 012,CADENA DEMO 03,Activo,Baja,13,34,14777752,1697457,Monitorear
+5000051,PUNTO DEMO 03 024,CADENA DEMO 03,Activo,Baja,10,16,14876159,1636612,Monitorear
+5000059,PUNTO DEMO 03 032,CADENA DEMO 03,Activo,Baja,13,42,17342401,1626522,Monitorear
+5000048,PUNTO DEMO 03 021,CADENA DEMO 03,Activo,Baja,10,21,26829257,1575926,Monitorear
+5000036,PUNTO DEMO 03 009,CADENA DEMO 03,Activo,Baja,10,33,15253733,1528156,Monitorear
+5000279,PUNTO DEMO 11 003,CADENA DEMO 11,Activo,Baja,8,15,31795856,1522946,Monitorear
+5000030,PUNTO DEMO 03 003,CADENA DEMO 03,Activo,Baja,12,31,17333943,1405433,Monitorear
+5000035,PUNTO DEMO 03 008,CADENA DEMO 03,Activo,Baja,12,14,19141219,1352877,Monitorear
+5000040,PUNTO DEMO 03 013,CADENA DEMO 03,Activo,Baja,13,40,17809683,1321613,Monitorear
+5000165,PUNTO DEMO 06 008,CADENA DEMO 06,Activo,Baja,7,21,16435116,1301356,Monitorear
+5000073,PUNTO DEMO 03 046,CADENA DEMO 03,Activo,Baja,10,32,12684325,1271599,Monitorear
+5000076,PUNTO DEMO 03 049,CADENA DEMO 03,Activo,Baja,10,16,22097558,1188864,Monitorear
+5000070,PUNTO DEMO 03 043,CADENA DEMO 03,Activo,Baja,10,40,13384904,1168628,Monitorear
+5000069,PUNTO DEMO 03 042,CADENA DEMO 03,Activo,Baja,12,25,11433294,1156098,Monitorear
+5000277,PUNTO DEMO 11 001,CADENA DEMO 11,Activo,Baja,8,17,10662008,1107182,Monitorear
+5000159,PUNTO DEMO 06 002,CADENA DEMO 06,Activo,Baja,7,18,14629368,1044955,Monitorear
+5000034,PUNTO DEMO 03 007,CADENA DEMO 03,Activo,Baja,11,31,13198863,1042832,Monitorear
+5000066,PUNTO DEMO 03 039,CADENA DEMO 03,Activo,Baja,10,47,11048546,1017451,Monitorear
+5000280,PUNTO DEMO 11 004,CADENA DEMO 11,Activo,Baja,6,17,8867655,1001264,Monitorear
+5000061,PUNTO DEMO 03 034,CADENA DEMO 03,Activo,Baja,13,14,11716417,916258,Monitorear
+5000043,PUNTO DEMO 03 016,CADENA DEMO 03,Activo,Baja,13,43,12188114,879432,Monitorear
+5000261,PUNTO DEMO 09 006,CADENA DEMO 09,Activo,Baja,11,19,12713706,874704,Monitorear
+5000045,PUNTO DEMO 03 018,CADENA DEMO 03,Activo,Baja,14,29,13598125,858267,Monitorear
+5000174,PUNTO DEMO 06 017,CADENA DEMO 06,Activo,Baja,9,20,14887165,704855,Monitorear
+5000031,PUNTO DEMO 03 004,CADENA DEMO 03,Activo,Baja,11,42,33375367,680455,Monitorear
+5000042,PUNTO DEMO 03 015,CADENA DEMO 03,Activo,Baja,10,25,11696245,586936,Monitorear
+5000264,PUNTO DEMO 09 009,CADENA DEMO 09,Activo,Baja,7,18,9431313,572501,Monitorear
+5000052,PUNTO DEMO 03 025,CADENA DEMO 03,Activo,Baja,11,30,32774919,467688,Monitorear
+5000168,PUNTO DEMO 06 011,CADENA DEMO 06,Activo,Baja,9,17,14141229,415919,Monitorear
+5000260,PUNTO DEMO 09 005,CADENA DEMO 09,Activo,Baja,11,21,26722737,252347,Monitorear
+5000258,PUNTO DEMO 09 003,CADENA DEMO 09,Activo,Baja,9,21,18104875,109470,Monitorear
+5000262,PUNTO DEMO 09 007,CADENA DEMO 09,Activo,Baja,9,28,9387354,66952,Monitorear
+5000148,PUNTO DEMO 04 013,CADENA DEMO 04,Activo,Baja,9,40,73156022,0,Monitorear
+5000162,PUNTO DEMO 06 005,CADENA DEMO 06,Activo,Baja,9,22,16557592,0,Monitorear
+5000166,PUNTO DEMO 06 009,CADENA DEMO 06,Activo,Baja,10,20,13734975,0,Monitorear
+5000164,PUNTO DEMO 06 007,CADENA DEMO 06,Activo,Baja,9,33,26619515,0,Monitorear
+5000001,PUNTO DEMO 01 NORTE,CADENA DEMO 01,Activo,Baja,15,71,667480558,0,Monitorear
+5000182,PUNTO DEMO 07 NORTE,CADENA DEMO 07,Activo,Baja,7,11,132557555,0,Monitorear
+5000008,PUNTO DEMO 01 008,CADENA DEMO 01,Activo,Baja,12,57,202393026,0,Monitorear
+5000024,PUNTO DEMO 02 004,CADENA DEMO 02,Activo,Baja,9,45,485852672,0,Monitorear
+5000141,PUNTO DEMO 04 006,CADENA DEMO 04,Activo,Baja,8,44,74067724,0,Monitorear
+5000183,PUNTO DEMO 07 002,CADENA DEMO 07,Activo,Baja,7,9,168817164,0,Monitorear
+5000146,PUNTO DEMO 04 011,CADENA DEMO 04,Activo,Baja,8,32,35570106,0,Monitorear
+5000265,PUNTO DEMO 09 010,CADENA DEMO 09,Activo,Baja,7,17,6552066,0,Monitorear
+5000021,PUNTO DEMO 02 BAHIA,CADENA DEMO 02,Activo,Baja,10,45,612071530,0,Monitorear
+5000161,PUNTO DEMO 06 004,CADENA DEMO 06,Activo,Baja,11,21,34894013,0,Monitorear
+5000278,PUNTO DEMO 11 002,CADENA DEMO 11,Activo,Baja,7,9,9720674,0,Monitorear
+5000012,PUNTO DEMO 01 012,CADENA DEMO 01,Activo,Baja,14,76,145417096,0,Monitorear
+5000136,CENTRO DEMO 04,CADENA DEMO 04,Activo,Baja,15,62,270546953,0,Monitorear
+5000163,PUNTO DEMO 06 006,CADENA DEMO 06,Activo,Baja,9,20,14103297,0,Monitorear
+5000140,PUNTO DEMO 04 005,CADENA DEMO 04,Activo,Baja,10,42,28514990,0,Monitorear
+5000254,PUNTO DEMO 08 001,CADENA DEMO 08,Activo,Baja,11,16,134314994,0,Monitorear
+5000004,PUNTO DEMO 01 004,CADENA DEMO 01,Activo,Baja,13,53,588274136,0,Monitorear
+5000023,PUNTO DEMO 02 003,CADENA DEMO 02,Activo,Baja,10,49,782625208,0,Monitorear
+5000281,PUNTO DEMO 11 005,CADENA DEMO 11,Activo,Baja,9,15,6312193,0,Monitorear
+5000169,PUNTO DEMO 06 012,CADENA DEMO 06,Activo,Baja,9,28,15924964,0,Monitorear
+5000274,PUNTO DEMO 10 UNICO,CADENA DEMO 10,Activo,Baja,7,15,108843944,0,Monitorear
+5000143,PUNTO DEMO 04 008,CADENA DEMO 04,Activo,Baja,8,43,260423061,0,Monitorear
+5000256,PUNTO DEMO 09 001,CADENA DEMO 09,Activo,Baja,8,19,10877645,0,Monitorear
+5000003,PUNTO DEMO 01 003,CADENA DEMO 01,Activo,Baja,14,71,199060112,0,Monitorear
+5000013,PUNTO DEMO 01 N 001,CADENA DEMO 01,Nuevo,Desarrollar,12,66,5895701,5919052,Plan de surtido y frecuencia para consolidar
+5000080,PUNTO DEMO 03 N 004,CADENA DEMO 03,Nuevo,Desarrollar,11,38,1431199,1464639,Plan de surtido y frecuencia para consolidar
+5000077,PUNTO DEMO 03 N 001,CADENA DEMO 03,Nuevo,Desarrollar,11,38,847141,863752,Plan de surtido y frecuencia para consolidar
+5000081,PUNTO DEMO 03 N 005,CADENA DEMO 03,Nuevo,Desarrollar,15,22,786311,799727,Plan de surtido y frecuencia para consolidar
+5000282,PUNTO DEMO 11 N 001,CADENA DEMO 11,Nuevo,Desarrollar,8,9,779161,798002,Plan de surtido y frecuencia para consolidar
+5000150,PUNTO DEMO 04 N 001,CADENA DEMO 04,Nuevo,Desarrollar,7,27,756152,764043,Plan de surtido y frecuencia para consolidar
+5000079,PUNTO DEMO 03 N 003,CADENA DEMO 03,Nuevo,Desarrollar,11,49,504048,520576,Plan de surtido y frecuencia para consolidar
+5000178,PUNTO DEMO 06 N 001,CADENA DEMO 06,Nuevo,Desarrollar,7,23,317720,329978,Plan de surtido y frecuencia para consolidar
+5000078,PUNTO DEMO 03 N 002,CADENA DEMO 03,Nuevo,Desarrollar,17,16,263902,277310,Plan de surtido y frecuencia para consolidar
+5000266,PUNTO DEMO 09 N 001,CADENA DEMO 09,Nuevo,Desarrollar,7,16,193824,210591,Plan de surtido y frecuencia para consolidar
+5000155,PUNTO DEMO 05 L 001,CADENA DEMO 05,Perdido,Reactivar,12,55,16566688,16566688,"Contactar, validar continuidad y recuperar pedido"
+5000025,PUNTO DEMO 02 L 001,CADENA DEMO 02,Perdido,Reactivar,9,46,6230821,6230821,"Contactar, validar continuidad y recuperar pedido"
+5000014,PUNTO DEMO 01 L 001,CADENA DEMO 01,Perdido,Reactivar,11,56,4967143,5019921,"Contactar, validar continuidad y recuperar pedido"
+5000267,PUNTO DEMO 09 L 001,CADENA DEMO 09,Perdido,Reactivar,10,21,4012230,4372585,"Contactar, validar continuidad y recuperar pedido"
+5000151,PUNTO DEMO 04 L 001,CADENA DEMO 04,Perdido,Reactivar,9,31,930287,930287,"Contactar, validar continuidad y recuperar pedido"
+5000084,PUNTO DEMO 03 L 003,CADENA DEMO 03,Perdido,Reactivar,10,16,843978,919049,"Contactar, validar continuidad y recuperar pedido"
+5000179,PUNTO DEMO 06 L 001,CADENA DEMO 06,Perdido,Reactivar,9,14,582002,606113,"Contactar, validar continuidad y recuperar pedido"
+5000083,PUNTO DEMO 03 L 002,CADENA DEMO 03,Perdido,Reactivar,12,19,522620,548537,"Contactar, validar continuidad y recuperar pedido"
+5000082,PUNTO DEMO 03 L 001,CADENA DEMO 03,Perdido,Reactivar,10,42,512802,514807,"Contactar, validar continuidad y recuperar pedido"
+5000085,PUNTO DEMO 03 L 004,CADENA DEMO 03,Perdido,Reactivar,10,12,511953,513653,"Contactar, validar continuidad y recuperar pedido"
+5000087,PUNTO DEMO 03 L 006,CADENA DEMO 03,Perdido,Reactivar,13,48,449963,468641,"Contactar, validar continuidad y recuperar pedido"
+5000086,PUNTO DEMO 03 L 005,CADENA DEMO 03,Perdido,Reactivar,10,39,414704,421063,"Contactar, validar continuidad y recuperar pedido"
+5000088,PUNTO DEMO 03 L 007,CADENA DEMO 03,Perdido,Reactivar,10,19,393096,402491,"Contactar, validar continuidad y recuperar pedido"
+5000219,PUNTO INACTIVO C07 036,CADENA DEMO 07,Solo devoluciones,Depurar,1,1,-47498,0,Depurar maestro: validar si el punto sigue activo
+5000090,PUNTO INACTIVO C03 002,CADENA DEMO 03,Solo devoluciones,Depurar,1,1,-39047,0,Depurar maestro: validar si el punto sigue activo
+5000187,PUNTO INACTIVO C07 004,CADENA DEMO 07,Solo devoluciones,Depurar,1,1,-32922,0,Depurar maestro: validar si el punto sigue activo
+5000126,PUNTO INACTIVO C03 038,CADENA DEMO 03,Solo devoluciones,Depurar,1,1,-49389,0,Depurar maestro: validar si el punto sigue activo
+5000220,PUNTO INACTIVO C07 037,CADENA DEMO 07,Solo devoluciones,Depurar,1,1,-15928,0,Depurar maestro: validar si el punto sigue activo
+5000239,PUNTO INACTIVO C07 056,CADENA DEMO 07,Solo devoluciones,Depurar,1,1,-51472,0,Depurar maestro: validar si el punto sigue activo
+5000249,PUNTO INACTIVO C07 066,CADENA DEMO 07,Solo devoluciones,Depurar,1,1,-31107,0,Depurar maestro: validar si el punto sigue activo
+5000134,PUNTO INACTIVO C03 046,CADENA DEMO 03,Solo devoluciones,Depurar,1,1,-48036,0,Depurar maestro: validar si el punto sigue activo
+5000132,PUNTO INACTIVO C03 044,CADENA DEMO 03,Solo devoluciones,Depurar,1,1,-42876,0,Depurar maestro: validar si el punto sigue activo
+5000186,PUNTO INACTIVO C07 003,CADENA DEMO 07,Solo devoluciones,Depurar,1,1,-7070,0,Depurar maestro: validar si el punto sigue activo
+5000185,PUNTO INACTIVO C07 002,CADENA DEMO 07,Solo devoluciones,Depurar,1,1,-20952,0,Depurar maestro: validar si el punto sigue activo
+5000210,PUNTO INACTIVO C07 027,CADENA DEMO 07,Solo devoluciones,Depurar,1,1,-42823,0,Depurar maestro: validar si el punto sigue activo
+5000191,PUNTO INACTIVO C07 008,CADENA DEMO 07,Solo devoluciones,Depurar,1,1,-37808,0,Depurar maestro: validar si el punto sigue activo
+5000208,PUNTO INACTIVO C07 025,CADENA DEMO 07,Solo devoluciones,Depurar,1,1,-11185,0,Depurar maestro: validar si el punto sigue activo
+5000209,PUNTO INACTIVO C07 026,CADENA DEMO 07,Solo devoluciones,Depurar,1,1,-29190,0,Depurar maestro: validar si el punto sigue activo
+5000224,PUNTO INACTIVO C07 041,CADENA DEMO 07,Solo devoluciones,Depurar,1,1,-10719,0,Depurar maestro: validar si el punto sigue activo
+5000104,PUNTO INACTIVO C03 016,CADENA DEMO 03,Solo devoluciones,Depurar,1,1,-8009,0,Depurar maestro: validar si el punto sigue activo
+5000196,PUNTO INACTIVO C07 013,CADENA DEMO 07,Solo devoluciones,Depurar,1,1,-53033,0,Depurar maestro: validar si el punto sigue activo
+5000156,PUNTO INACTIVO C05 001,CADENA DEMO 05,Solo devoluciones,Depurar,1,1,-46305,0,Depurar maestro: validar si el punto sigue activo
+5000222,PUNTO INACTIVO C07 039,CADENA DEMO 07,Solo devoluciones,Depurar,1,1,-52225,0,Depurar maestro: validar si el punto sigue activo
+5000019,PUNTO INACTIVO C01 005,CADENA DEMO 01,Solo devoluciones,Depurar,1,1,-17344,0,Depurar maestro: validar si el punto sigue activo
+5000111,PUNTO INACTIVO C03 023,CADENA DEMO 03,Solo devoluciones,Depurar,1,1,-34267,0,Depurar maestro: validar si el punto sigue activo
+5000202,PUNTO INACTIVO C07 019,CADENA DEMO 07,Solo devoluciones,Depurar,1,1,-36567,0,Depurar maestro: validar si el punto sigue activo
+5000230,PUNTO INACTIVO C07 047,CADENA DEMO 07,Solo devoluciones,Depurar,1,1,-14778,0,Depurar maestro: validar si el punto sigue activo
+5000244,PUNTO INACTIVO C07 061,CADENA DEMO 07,Solo devoluciones,Depurar,1,1,-33784,0,Depurar maestro: validar si el punto sigue activo
+5000130,PUNTO INACTIVO C03 042,CADENA DEMO 03,Solo devoluciones,Depurar,1,1,-28249,0,Depurar maestro: validar si el punto sigue activo
+5000107,PUNTO INACTIVO C03 019,CADENA DEMO 03,Solo devoluciones,Depurar,1,1,-10783,0,Depurar maestro: validar si el punto sigue activo
+5000253,PUNTO INACTIVO C07 070,CADENA DEMO 07,Solo devoluciones,Depurar,1,1,-27042,0,Depurar maestro: validar si el punto sigue activo
+5000027,PUNTO INACTIVO C02 002,CADENA DEMO 02,Solo devoluciones,Depurar,1,1,-41742,0,Depurar maestro: validar si el punto sigue activo
+5000181,PUNTO INACTIVO C06 002,CADENA DEMO 06,Solo devoluciones,Depurar,1,1,-6419,0,Depurar maestro: validar si el punto sigue activo
+5000207,PUNTO INACTIVO C07 024,CADENA DEMO 07,Solo devoluciones,Depurar,1,1,-32750,0,Depurar maestro: validar si el punto sigue activo
+5000089,PUNTO INACTIVO C03 001,CADENA DEMO 03,Solo devoluciones,Depurar,1,1,-29020,0,Depurar maestro: validar si el punto sigue activo
+5000114,PUNTO INACTIVO C03 026,CADENA DEMO 03,Solo devoluciones,Depurar,1,1,-51770,0,Depurar maestro: validar si el punto sigue activo
+5000213,PUNTO INACTIVO C07 030,CADENA DEMO 07,Solo devoluciones,Depurar,1,1,-52364,0,Depurar maestro: validar si el punto sigue activo
+5000225,PUNTO INACTIVO C07 042,CADENA DEMO 07,Solo devoluciones,Depurar,1,1,-15700,0,Depurar maestro: validar si el punto sigue activo
+5000248,PUNTO INACTIVO C07 065,CADENA DEMO 07,Solo devoluciones,Depurar,1,1,-21910,0,Depurar maestro: validar si el punto sigue activo
+5000113,PUNTO INACTIVO C03 025,CADENA DEMO 03,Solo devoluciones,Depurar,1,1,-36531,0,Depurar maestro: validar si el punto sigue activo
+5000247,PUNTO INACTIVO C07 064,CADENA DEMO 07,Solo devoluciones,Depurar,1,1,-8732,0,Depurar maestro: validar si el punto sigue activo
+5000188,PUNTO INACTIVO C07 005,CADENA DEMO 07,Solo devoluciones,Depurar,1,1,-48903,0,Depurar maestro: validar si el punto sigue activo
+5000117,PUNTO INACTIVO C03 029,CADENA DEMO 03,Solo devoluciones,Depurar,1,1,-11840,0,Depurar maestro: validar si el punto sigue activo
+5000153,PUNTO INACTIVO C04 002,CADENA DEMO 04,Solo devoluciones,Depurar,1,1,-35061,0,Depurar maestro: validar si el punto sigue activo
+5000226,PUNTO INACTIVO C07 043,CADENA DEMO 07,Solo devoluciones,Depurar,1,1,-19109,0,Depurar maestro: validar si el punto sigue activo
+5000094,PUNTO INACTIVO C03 006,CADENA DEMO 03,Solo devoluciones,Depurar,1,1,-53777,0,Depurar maestro: validar si el punto sigue activo
+5000237,PUNTO INACTIVO C07 054,CADENA DEMO 07,Solo devoluciones,Depurar,1,1,-33020,0,Depurar maestro: validar si el punto sigue activo
+5000227,PUNTO INACTIVO C07 044,CADENA DEMO 07,Solo devoluciones,Depurar,1,1,-50829,0,Depurar maestro: validar si el punto sigue activo
+5000125,PUNTO INACTIVO C03 037,CADENA DEMO 03,Solo devoluciones,Depurar,1,1,-25366,0,Depurar maestro: validar si el punto sigue activo
+5000097,PUNTO INACTIVO C03 009,CADENA DEMO 03,Solo devoluciones,Depurar,1,1,-32704,0,Depurar maestro: validar si el punto sigue activo
+5000251,PUNTO INACTIVO C07 068,CADENA DEMO 07,Solo devoluciones,Depurar,1,1,-38227,0,Depurar maestro: validar si el punto sigue activo
+5000101,PUNTO INACTIVO C03 013,CADENA DEMO 03,Solo devoluciones,Depurar,1,1,-7902,0,Depurar maestro: validar si el punto sigue activo
+5000018,PUNTO INACTIVO C01 004,CADENA DEMO 01,Solo devoluciones,Depurar,1,1,-36952,0,Depurar maestro: validar si el punto sigue activo
+5000120,PUNTO INACTIVO C03 032,CADENA DEMO 03,Solo devoluciones,Depurar,1,1,-41722,0,Depurar maestro: validar si el punto sigue activo
+5000271,PUNTO INACTIVO C09 004,CADENA DEMO 09,Solo devoluciones,Depurar,1,1,-30155,0,Depurar maestro: validar si el punto sigue activo
+5000273,PUNTO INACTIVO C09 006,CADENA DEMO 09,Solo devoluciones,Depurar,1,1,-9238,0,Depurar maestro: validar si el punto sigue activo
+5000233,PUNTO INACTIVO C07 050,CADENA DEMO 07,Solo devoluciones,Depurar,1,1,-54383,0,Depurar maestro: validar si el punto sigue activo
+5000096,PUNTO INACTIVO C03 008,CADENA DEMO 03,Solo devoluciones,Depurar,1,1,-48154,0,Depurar maestro: validar si el punto sigue activo
+5000015,PUNTO INACTIVO C01 001,CADENA DEMO 01,Solo devoluciones,Depurar,1,1,-54137,0,Depurar maestro: validar si el punto sigue activo
+5000215,PUNTO INACTIVO C07 032,CADENA DEMO 07,Solo devoluciones,Depurar,1,1,-46720,0,Depurar maestro: validar si el punto sigue activo
+5000026,PUNTO INACTIVO C02 001,CADENA DEMO 02,Solo devoluciones,Depurar,1,1,-5965,0,Depurar maestro: validar si el punto sigue activo
+5000228,PUNTO INACTIVO C07 045,CADENA DEMO 07,Solo devoluciones,Depurar,1,1,-35833,0,Depurar maestro: validar si el punto sigue activo
+5000105,PUNTO INACTIVO C03 017,CADENA DEMO 03,Solo devoluciones,Depurar,1,1,-20914,0,Depurar maestro: validar si el punto sigue activo
+5000192,PUNTO INACTIVO C07 009,CADENA DEMO 07,Solo devoluciones,Depurar,1,1,-7345,0,Depurar maestro: validar si el punto sigue activo
+5000135,PUNTO INACTIVO C03 047,CADENA DEMO 03,Solo devoluciones,Depurar,1,1,-9819,0,Depurar maestro: validar si el punto sigue activo
+5000194,PUNTO INACTIVO C07 011,CADENA DEMO 07,Solo devoluciones,Depurar,1,1,-16958,0,Depurar maestro: validar si el punto sigue activo
+5000123,PUNTO INACTIVO C03 035,CADENA DEMO 03,Solo devoluciones,Depurar,1,1,-19874,0,Depurar maestro: validar si el punto sigue activo
+5000109,PUNTO INACTIVO C03 021,CADENA DEMO 03,Solo devoluciones,Depurar,1,1,-14110,0,Depurar maestro: validar si el punto sigue activo
+5000199,PUNTO INACTIVO C07 016,CADENA DEMO 07,Solo devoluciones,Depurar,1,1,-9098,0,Depurar maestro: validar si el punto sigue activo
+5000098,PUNTO INACTIVO C03 010,CADENA DEMO 03,Solo devoluciones,Depurar,1,1,-29728,0,Depurar maestro: validar si el punto sigue activo
+5000285,PUNTO INACTIVO C11 003,CADENA DEMO 11,Solo devoluciones,Depurar,1,1,-42739,0,Depurar maestro: validar si el punto sigue activo
+5000229,PUNTO INACTIVO C07 046,CADENA DEMO 07,Solo devoluciones,Depurar,1,1,-7681,0,Depurar maestro: validar si el punto sigue activo
+5000252,PUNTO INACTIVO C07 069,CADENA DEMO 07,Solo devoluciones,Depurar,1,1,-28652,0,Depurar maestro: validar si el punto sigue activo
+5000020,PUNTO INACTIVO C01 006,CADENA DEMO 01,Solo devoluciones,Depurar,1,1,-50156,0,Depurar maestro: validar si el punto sigue activo
+5000223,PUNTO INACTIVO C07 040,CADENA DEMO 07,Solo devoluciones,Depurar,1,1,-34907,0,Depurar maestro: validar si el punto sigue activo
+5000195,PUNTO INACTIVO C07 012,CADENA DEMO 07,Solo devoluciones,Depurar,1,1,-44385,0,Depurar maestro: validar si el punto sigue activo
+5000203,PUNTO INACTIVO C07 020,CADENA DEMO 07,Solo devoluciones,Depurar,1,1,-36313,0,Depurar maestro: validar si el punto sigue activo
+5000128,PUNTO INACTIVO C03 040,CADENA DEMO 03,Solo devoluciones,Depurar,1,1,-37773,0,Depurar maestro: validar si el punto sigue activo
+5000286,PUNTO INACTIVO C11 004,CADENA DEMO 11,Solo devoluciones,Depurar,1,1,-10547,0,Depurar maestro: validar si el punto sigue activo
+5000201,PUNTO INACTIVO C07 018,CADENA DEMO 07,Solo devoluciones,Depurar,1,1,-30294,0,Depurar maestro: validar si el punto sigue activo
+5000102,PUNTO INACTIVO C03 014,CADENA DEMO 03,Solo devoluciones,Depurar,1,1,-48378,0,Depurar maestro: validar si el punto sigue activo
+5000221,PUNTO INACTIVO C07 038,CADENA DEMO 07,Solo devoluciones,Depurar,1,1,-40801,0,Depurar maestro: validar si el punto sigue activo
+5000211,PUNTO INACTIVO C07 028,CADENA DEMO 07,Solo devoluciones,Depurar,1,1,-30136,0,Depurar maestro: validar si el punto sigue activo
+5000231,PUNTO INACTIVO C07 048,CADENA DEMO 07,Solo devoluciones,Depurar,1,1,-29800,0,Depurar maestro: validar si el punto sigue activo
+5000184,PUNTO INACTIVO C07 001,CADENA DEMO 07,Solo devoluciones,Depurar,1,1,-10085,0,Depurar maestro: validar si el punto sigue activo
+5000152,PUNTO INACTIVO C04 001,CADENA DEMO 04,Solo devoluciones,Depurar,1,1,-11711,0,Depurar maestro: validar si el punto sigue activo
+5000268,PUNTO INACTIVO C09 001,CADENA DEMO 09,Solo devoluciones,Depurar,1,1,-15368,0,Depurar maestro: validar si el punto sigue activo
+5000283,PUNTO INACTIVO C11 001,CADENA DEMO 11,Solo devoluciones,Depurar,1,1,-37375,0,Depurar maestro: validar si el punto sigue activo
+5000238,PUNTO INACTIVO C07 055,CADENA DEMO 07,Solo devoluciones,Depurar,1,1,-41877,0,Depurar maestro: validar si el punto sigue activo
+5000131,PUNTO INACTIVO C03 043,CADENA DEMO 03,Solo devoluciones,Depurar,1,1,-28396,0,Depurar maestro: validar si el punto sigue activo
+5000108,PUNTO INACTIVO C03 020,CADENA DEMO 03,Solo devoluciones,Depurar,1,1,-18054,0,Depurar maestro: validar si el punto sigue activo
+5000106,PUNTO INACTIVO C03 018,CADENA DEMO 03,Solo devoluciones,Depurar,1,1,-27041,0,Depurar maestro: validar si el punto sigue activo
+5000118,PUNTO INACTIVO C03 030,CADENA DEMO 03,Solo devoluciones,Depurar,1,1,-42544,0,Depurar maestro: validar si el punto sigue activo
+5000269,PUNTO INACTIVO C09 002,CADENA DEMO 09,Solo devoluciones,Depurar,1,1,-20966,0,Depurar maestro: validar si el punto sigue activo
+5000284,PUNTO INACTIVO C11 002,CADENA DEMO 11,Solo devoluciones,Depurar,1,1,-46887,0,Depurar maestro: validar si el punto sigue activo
+5000095,PUNTO INACTIVO C03 007,CADENA DEMO 03,Solo devoluciones,Depurar,1,1,-17562,0,Depurar maestro: validar si el punto sigue activo
+5000240,PUNTO INACTIVO C07 057,CADENA DEMO 07,Solo devoluciones,Depurar,1,1,-50189,0,Depurar maestro: validar si el punto sigue activo
+5000190,PUNTO INACTIVO C07 007,CADENA DEMO 07,Solo devoluciones,Depurar,1,1,-6378,0,Depurar maestro: validar si el punto sigue activo
+5000214,PUNTO INACTIVO C07 031,CADENA DEMO 07,Solo devoluciones,Depurar,1,1,-18745,0,Depurar maestro: validar si el punto sigue activo
+5000276,PUNTO INACTIVO C10 002,CADENA DEMO 10,Solo devoluciones,Depurar,1,1,-32954,0,Depurar maestro: validar si el punto sigue activo
+5000245,PUNTO INACTIVO C07 062,CADENA DEMO 07,Solo devoluciones,Depurar,1,1,-18299,0,Depurar maestro: validar si el punto sigue activo
+5000217,PUNTO INACTIVO C07 034,CADENA DEMO 07,Solo devoluciones,Depurar,1,1,-28659,0,Depurar maestro: validar si el punto sigue activo
+5000100,PUNTO INACTIVO C03 012,CADENA DEMO 03,Solo devoluciones,Depurar,1,1,-10438,0,Depurar maestro: validar si el punto sigue activo
+5000091,PUNTO INACTIVO C03 003,CADENA DEMO 03,Solo devoluciones,Depurar,1,1,-5436,0,Depurar maestro: validar si el punto sigue activo
+5000206,PUNTO INACTIVO C07 023,CADENA DEMO 07,Solo devoluciones,Depurar,1,1,-43159,0,Depurar maestro: validar si el punto sigue activo
+5000115,PUNTO INACTIVO C03 027,CADENA DEMO 03,Solo devoluciones,Depurar,1,1,-17375,0,Depurar maestro: validar si el punto sigue activo
+5000242,PUNTO INACTIVO C07 059,CADENA DEMO 07,Solo devoluciones,Depurar,1,1,-6177,0,Depurar maestro: validar si el punto sigue activo
+5000193,PUNTO INACTIVO C07 010,CADENA DEMO 07,Solo devoluciones,Depurar,1,1,-46314,0,Depurar maestro: validar si el punto sigue activo
+5000157,PUNTO INACTIVO C05 002,CADENA DEMO 05,Solo devoluciones,Depurar,1,1,-30678,0,Depurar maestro: validar si el punto sigue activo
+5000133,PUNTO INACTIVO C03 045,CADENA DEMO 03,Solo devoluciones,Depurar,1,1,-5226,0,Depurar maestro: validar si el punto sigue activo
+5000270,PUNTO INACTIVO C09 003,CADENA DEMO 09,Solo devoluciones,Depurar,1,1,-7716,0,Depurar maestro: validar si el punto sigue activo
+5000127,PUNTO INACTIVO C03 039,CADENA DEMO 03,Solo devoluciones,Depurar,1,1,-15942,0,Depurar maestro: validar si el punto sigue activo
+5000204,PUNTO INACTIVO C07 021,CADENA DEMO 07,Solo devoluciones,Depurar,1,1,-46365,0,Depurar maestro: validar si el punto sigue activo
+5000232,PUNTO INACTIVO C07 049,CADENA DEMO 07,Solo devoluciones,Depurar,1,1,-18044,0,Depurar maestro: validar si el punto sigue activo
+5000236,PUNTO INACTIVO C07 053,CADENA DEMO 07,Solo devoluciones,Depurar,1,1,-34900,0,Depurar maestro: validar si el punto sigue activo
+5000205,PUNTO INACTIVO C07 022,CADENA DEMO 07,Solo devoluciones,Depurar,1,1,-54248,0,Depurar maestro: validar si el punto sigue activo
+5000246,PUNTO INACTIVO C07 063,CADENA DEMO 07,Solo devoluciones,Depurar,1,1,-32528,0,Depurar maestro: validar si el punto sigue activo
+5000122,PUNTO INACTIVO C03 034,CADENA DEMO 03,Solo devoluciones,Depurar,1,1,-10771,0,Depurar maestro: validar si el punto sigue activo
+5000197,PUNTO INACTIVO C07 014,CADENA DEMO 07,Solo devoluciones,Depurar,1,1,-30346,0,Depurar maestro: validar si el punto sigue activo
+5000092,PUNTO INACTIVO C03 004,CADENA DEMO 03,Solo devoluciones,Depurar,1,1,-6825,0,Depurar maestro: validar si el punto sigue activo
+5000129,PUNTO INACTIVO C03 041,CADENA DEMO 03,Solo devoluciones,Depurar,1,1,-6987,0,Depurar maestro: validar si el punto sigue activo
+5000099,PUNTO INACTIVO C03 011,CADENA DEMO 03,Solo devoluciones,Depurar,1,1,-29076,0,Depurar maestro: validar si el punto sigue activo
+5000017,PUNTO INACTIVO C01 003,CADENA DEMO 01,Solo devoluciones,Depurar,1,1,-46295,0,Depurar maestro: validar si el punto sigue activo
+5000116,PUNTO INACTIVO C03 028,CADENA DEMO 03,Solo devoluciones,Depurar,1,1,-7874,0,Depurar maestro: validar si el punto sigue activo
+5000103,PUNTO INACTIVO C03 015,CADENA DEMO 03,Solo devoluciones,Depurar,1,1,-5773,0,Depurar maestro: validar si el punto sigue activo
+5000121,PUNTO INACTIVO C03 033,CADENA DEMO 03,Solo devoluciones,Depurar,1,1,-20439,0,Depurar maestro: validar si el punto sigue activo
+5000216,PUNTO INACTIVO C07 033,CADENA DEMO 07,Solo devoluciones,Depurar,1,1,-8981,0,Depurar maestro: validar si el punto sigue activo
+5000189,PUNTO INACTIVO C07 006,CADENA DEMO 07,Solo devoluciones,Depurar,1,1,-27876,0,Depurar maestro: validar si el punto sigue activo
+5000241,PUNTO INACTIVO C07 058,CADENA DEMO 07,Solo devoluciones,Depurar,1,1,-48986,0,Depurar maestro: validar si el punto sigue activo
+5000180,PUNTO INACTIVO C06 001,CADENA DEMO 06,Solo devoluciones,Depurar,1,1,-13658,0,Depurar maestro: validar si el punto sigue activo
+5000243,PUNTO INACTIVO C07 060,CADENA DEMO 07,Solo devoluciones,Depurar,1,1,-48064,0,Depurar maestro: validar si el punto sigue activo
+5000198,PUNTO INACTIVO C07 015,CADENA DEMO 07,Solo devoluciones,Depurar,1,1,-27046,0,Depurar maestro: validar si el punto sigue activo
+5000235,PUNTO INACTIVO C07 052,CADENA DEMO 07,Solo devoluciones,Depurar,1,1,-15264,0,Depurar maestro: validar si el punto sigue activo
+5000110,PUNTO INACTIVO C03 022,CADENA DEMO 03,Solo devoluciones,Depurar,1,1,-41768,0,Depurar maestro: validar si el punto sigue activo
+5000119,PUNTO INACTIVO C03 031,CADENA DEMO 03,Solo devoluciones,Depurar,1,1,-47443,0,Depurar maestro: validar si el punto sigue activo
+5000234,PUNTO INACTIVO C07 051,CADENA DEMO 07,Solo devoluciones,Depurar,1,1,-48537,0,Depurar maestro: validar si el punto sigue activo
+5000112,PUNTO INACTIVO C03 024,CADENA DEMO 03,Solo devoluciones,Depurar,1,1,-32496,0,Depurar maestro: validar si el punto sigue activo
+5000218,PUNTO INACTIVO C07 035,CADENA DEMO 07,Solo devoluciones,Depurar,1,1,-19584,0,Depurar maestro: validar si el punto sigue activo
+5000250,PUNTO INACTIVO C07 067,CADENA DEMO 07,Solo devoluciones,Depurar,1,1,-54197,0,Depurar maestro: validar si el punto sigue activo
+5000212,PUNTO INACTIVO C07 029,CADENA DEMO 07,Solo devoluciones,Depurar,1,1,-48059,0,Depurar maestro: validar si el punto sigue activo
+5000200,PUNTO INACTIVO C07 017,CADENA DEMO 07,Solo devoluciones,Depurar,1,1,-10857,0,Depurar maestro: validar si el punto sigue activo
+5000275,PUNTO INACTIVO C10 001,CADENA DEMO 10,Solo devoluciones,Depurar,1,1,-10990,0,Depurar maestro: validar si el punto sigue activo
+5000016,PUNTO INACTIVO C01 002,CADENA DEMO 01,Solo devoluciones,Depurar,1,1,-10114,0,Depurar maestro: validar si el punto sigue activo
+5000093,PUNTO INACTIVO C03 005,CADENA DEMO 03,Solo devoluciones,Depurar,1,1,-30049,0,Depurar maestro: validar si el punto sigue activo
+5000272,PUNTO INACTIVO C09 005,CADENA DEMO 09,Solo devoluciones,Depurar,1,1,-5668,0,Depurar maestro: validar si el punto sigue activo
+5000124,PUNTO INACTIVO C03 036,CADENA DEMO 03,Solo devoluciones,Depurar,1,1,-35742,0,Depurar maestro: validar si el punto sigue activo

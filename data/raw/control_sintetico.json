@@ -1,0 +1,39 @@
+{
+  "descripcion": "Datos 100% sintéticos generados con semilla fija. No derivan de datos reales.",
+  "seed": 20240601,
+  "periodo": {
+    "desde": "2024-06-01",
+    "hasta": "2024-07-31",
+    "dias": 61
+  },
+  "filas_total": 67794,
+  "filas_moderno": 18026,
+  "filas_otros": 49768,
+  "ventas_total": 126887300800.86002,
+  "ventas_junio": 65368763921.33001,
+  "ventas_julio": 61518536879.52999,
+  "clientes": 2486,
+  "clientes_moderno": 286,
+  "skus": 216,
+  "skus_moderno": 135,
+  "moderno": {
+    "moderno_neto": 13600000000.0,
+    "moderno_junio": 6863720211.68,
+    "moderno_julio": 6736279788.320001,
+    "moderno_filas": 18026,
+    "moderno_objetivo": 13600000000.0,
+    "neto_por_cadena": {
+      "CADENA DEMO 01": 3998400000.0,
+      "CADENA DEMO 02": 3508800000.0,
+      "CADENA DEMO 03": 2475200000.0,
+      "CADENA DEMO 04": 1237600000.0,
+      "CADENA DEMO 05": 870400000.0,
+      "CADENA DEMO 06": 666400000.0,
+      "CADENA DEMO 07": 299200000.00000006,
+      "CADENA DEMO 08": 204000000.00000003,
+      "CADENA DEMO 09": 163200000.0,
+      "CADENA DEMO 10": 108799999.99999999,
+      "CADENA DEMO 11": 68000000.0
+    }
+  }
+}

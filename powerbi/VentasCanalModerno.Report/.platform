@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "VentasCanalModerno"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "3c9d5a71-2e64-4f08-b1a7-9e4c6d2f8a15"
+  }
+}

@@ -1,0 +1,59 @@
+/// SKUs con venta en el Canal Moderno.
+table Productos
+	lineageTag: e6624516-49d7-4343-b19a-8d6e2d987401
+
+	column material_cod
+		dataType: string
+		lineageTag: 8d92f241-6552-4f1d-a1a3-3100bbfc39dd
+		summarizeBy: none
+		sourceColumn: material_cod
+
+	column material
+		dataType: string
+		lineageTag: 59104eeb-e3a7-47d0-a1ae-815afa2ce5f0
+		summarizeBy: none
+		sourceColumn: material
+
+	column categoria
+		dataType: string
+		lineageTag: fea682a4-9381-4623-b9e1-bdd7fc11487e
+		summarizeBy: none
+		sourceColumn: categoria
+
+	column marca
+		dataType: string
+		lineageTag: 803ba5df-afc7-490c-9353-a719b9305e5b
+		summarizeBy: none
+		sourceColumn: marca
+
+	column ventas_total
+		dataType: int64
+		formatString: 0
+		lineageTag: 8cf61f77-4186-4bc0-b4c9-51762ce9955e
+		summarizeBy: none
+		sourceColumn: ventas_total
+
+		annotation SummarizationSetBy = Automatic
+
+	column clientes
+		dataType: int64
+		lineageTag: 60713b71-f32c-4b58-bd74-ed17b7260866
+		summarizeBy: sum
+		sourceColumn: clientes
+
+	column rank_ventas
+		dataType: int64
+		lineageTag: b3114339-ab57-4551-b3a4-09e8d744a0d9
+		summarizeBy: sum
+		sourceColumn: rank_ventas
+
+	partition Productos = m
+		mode: import
+		source =
+				let
+				    Origen = Csv.Document(File.Contents(RutaDatos & "/productos.csv"),[Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Encabezados = Table.PromoteHeaders(Origen, [PromoteAllScalars=true]),
+				    Tipos = Table.TransformColumnTypes(Encabezados,{{"ventas_total", Int64.Type},{"clientes", Int64.Type},{"rank_ventas", Int64.Type}})
+				in
+				    Tipos
+

@@ -1,0 +1,69 @@
+/// Desempeño por cadena del Canal Moderno.
+table Cadenas
+	lineageTag: 0385f7df-d5c4-42e6-83d1-3b645980f268
+
+	measure 'Var % Cadena' = DIVIDE ( SUM ( Cadenas[ventas_julio] ) - SUM ( Cadenas[ventas_junio] ), SUM ( Cadenas[ventas_junio] ) )
+		formatString: 0.0%
+		displayFolder: 03 Análisis
+		lineageTag: ff364ff4-d9af-47c7-b0a3-86acfdaae39c
+
+	measure 'Share Cadena' = DIVIDE ( SUM ( Cadenas[ventas_total] ), CALCULATE ( SUM ( Cadenas[ventas_total] ), ALL ( Cadenas ) ) )
+		formatString: 0.0%
+		displayFolder: 03 Análisis
+		lineageTag: a716da7a-134c-47c4-99d5-d00446bf3d91
+
+	column nombre_comercial
+		dataType: string
+		lineageTag: f32896fd-45ff-4aaf-8acb-74f86427bf9c
+		summarizeBy: none
+		sourceColumn: nombre_comercial
+
+	column ventas_junio
+		dataType: int64
+		formatString: 0
+		lineageTag: 25b5cf1b-2ea0-4f35-990a-d49e0a50c138
+		summarizeBy: none
+		sourceColumn: ventas_junio
+
+		annotation SummarizationSetBy = Automatic
+
+	column ventas_julio
+		dataType: int64
+		formatString: 0
+		lineageTag: 7410f1f9-fe7f-4fe5-a862-7af8f8457c3a
+		summarizeBy: none
+		sourceColumn: ventas_julio
+
+		annotation SummarizationSetBy = Automatic
+
+	column ventas_total
+		dataType: int64
+		formatString: 0
+		lineageTag: 164b65b9-261b-4cc5-8afe-a1a6a06eefbd
+		summarizeBy: none
+		sourceColumn: ventas_total
+
+		annotation SummarizationSetBy = Automatic
+
+	column puntos
+		dataType: int64
+		lineageTag: fd5ae1b8-24ca-4fe4-bfb6-6eb8c5674990
+		summarizeBy: sum
+		sourceColumn: puntos
+
+	column skus
+		dataType: int64
+		lineageTag: 1f774157-8cd4-4be2-a585-945e80e79d3b
+		summarizeBy: sum
+		sourceColumn: skus
+
+	partition Cadenas = m
+		mode: import
+		source =
+				let
+				    Origen = Csv.Document(File.Contents(RutaDatos & "/cadenas.csv"),[Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Encabezados = Table.PromoteHeaders(Origen, [PromoteAllScalars=true]),
+				    Tipos = Table.TransformColumnTypes(Encabezados,{{"ventas_junio", Int64.Type},{"ventas_julio", Int64.Type},{"ventas_total", Int64.Type},{"puntos", Int64.Type},{"skus", Int64.Type}})
+				in
+				    Tipos
+

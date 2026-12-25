@@ -1,0 +1,16 @@
+relationship Ventas_Calendario
+	fromColumn: Ventas.fecha
+	toColumn: Calendario.fecha
+
+relationship Ventas_Clientes
+	fromColumn: Ventas.cliente_cod
+	toColumn: Clientes.cliente_cod
+
+relationship Ventas_Productos
+	fromColumn: Ventas.material_cod
+	toColumn: Productos.material_cod
+
+relationship Ventas_Cadenas
+	fromColumn: Ventas.nombre_comercial
+	toColumn: Cadenas.nombre_comercial
+

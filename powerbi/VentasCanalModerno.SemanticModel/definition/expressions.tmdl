@@ -1,0 +1,3 @@
+expression RutaDatos = "C:\demo\ventas-canal-moderno\powerbi\data" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+	lineageTag: cac7c3e4-d20f-4365-bf06-660d9d309758
+

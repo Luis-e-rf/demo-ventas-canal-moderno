@@ -1,0 +1,1039 @@
+{
+  "periodo": {
+    "desde": "2024-06-01",
+    "hasta": "2024-07-31",
+    "dias": 61
+  },
+  "total_compania": {
+    "ventas": 126887300800.8604,
+    "junio": 65368763921.32985,
+    "julio": 61518536879.53017,
+    "var_pct": -5.890010474166774,
+    "clientes": 2486.0,
+    "skus": 216.0
+  },
+  "moderno": {
+    "ventas": 13599999999.999989,
+    "junio": 6863720211.679999,
+    "julio": 6736279788.319992,
+    "var_pct": -1.8567252077545615,
+    "share_pct": 10.718172673043235,
+    "clientes": 286.0,
+    "skus": 135.0,
+    "venta_promedio_cliente_dia": 779548.3205319265
+  },
+  "concentracion": {
+    "top1_pct": 29.400000000000006,
+    "top2_pct": 55.199999999999996,
+    "top3_pct": 73.4,
+    "top5_pct": 88.9,
+    "hhi": 2018.4400000000003,
+    "skus_para_80_pct": 21,
+    "top10_sku_share_pct": 62.986302949926454
+  },
+  "churn": {
+    "activos": 120,
+    "nuevos": 10,
+    "perdidos": 13,
+    "solo_devoluciones": 143,
+    "con_facturacion": 130,
+    "ventas_perdidas": 37514656.20999999,
+    "ventas_nuevas": 11947667.940000007,
+    "devoluciones_inactivos": -4095152.68
+  },
+  "devoluciones": {
+    "bruto": 13784827148.210005,
+    "devoluciones": -184827148.20999998,
+    "neto": 13600000000.000008,
+    "tasa_pct": 1.3408013479080894,
+    "mayor_devolucion_cadena": "CADENA DEMO 03",
+    "mayor_devolucion_cop": -81824792.99999997,
+    "peor_tasa_cadena": "CADENA DEMO 10",
+    "peor_tasa_pct": 10.000000008272055
+  },
+  "hallazgos": {
+    "resto_sin_c3_c5": {
+      "junio": 4983909069.089996,
+      "julio": 5270490930.909994,
+      "var_pct": 5.750142264781011
+    },
+    "mascotas": {
+      "ventas": 4196505049.4900007,
+      "share_pct": 30.856654775661795,
+      "var_pct": -11.787231248770148,
+      "delta": -262815194.650002
+    },
+    "alimento_humano": {
+      "ventas": 9403494950.509987,
+      "share_pct": 69.14334522433819,
+      "var_pct": 2.921299436611058
+    },
+    "producto_lider": {
+      "ventas": 2081859801.1700027,
+      "share_pct": 15.307792655661775,
+      "var_pct": 1.0431386235438156
+    },
+    "atunes": {
+      "ventas": 255565002.39999992,
+      "var_pct": 748.6137750933741,
+      "delta": 201683220.56000003
+    },
+    "viernes": {
+      "share_pct": 31.547563771764704,
+      "promedio": 536308584.11999995,
+      "c2_ventas": 2200079980.9799957,
+      "c2_share_pct": 51.278313598830174,
+      "ex_share_pct": 20.714966425994987
+    },
+    "martes_ex_share_pct": 22.91963868231733,
+    "miercoles_ex_share_pct": 21.244761953484222,
+    "devoluciones": {
+      "mayor_absoluta_cadena": "CADENA DEMO 03",
+      "mayor_absoluta_cop": -81824792.99999997,
+      "mayor_tasa_cadena": "CADENA DEMO 10",
+      "mayor_tasa_pct": 10.000000008272055,
+      "c3_tasa_pct": 3.19999998529539
+    },
+    "dormidos": {
+      "clientes": 143,
+      "devoluciones": -4095152.68,
+      "por_cadena": {
+        "CADENA DEMO 07": 70,
+        "CADENA DEMO 03": 47,
+        "CADENA DEMO 09": 6,
+        "CADENA DEMO 01": 6,
+        "CADENA DEMO 11": 4
+      }
+    },
+    "crecimiento_absoluto": {
+      "c2": 115376402.31999826,
+      "c1": 62966929.140001774,
+      "c3": -298133333.34000635,
+      "c5": -115888951.83999926
+    }
+  },
+  "cadenas": [
+    {
+      "nombre_comercial": "CADENA DEMO 01",
+      "ventas_junio": 1967716535.43,
+      "ventas_julio": 2030683464.5700018,
+      "puntos": 20,
+      "puntos_activos": 14,
+      "puntos_julio": 13,
+      "skus": 130,
+      "categorias": 11,
+      "dias_con_venta": 45,
+      "ventas_total": 3998400000.000002,
+      "var_pct": 3.2000000003172158,
+      "share_pct": 29.400000000000006,
+      "venta_por_punto_activo": 307569230.7692309,
+      "rank_ventas": 1,
+      "rank_var": 6,
+      "crecimiento_abs": 62966929.140001774,
+      "gap_recuperacion": 0.0,
+      "dias_promedio_cliente": 12.692307692307692,
+      "skus_promedio_cliente": 58.69230769230769,
+      "ticket_promedio_cliente": 307203681.25999993,
+      "puntos_con_facturacion": 13,
+      "share_acumulado": 29.400000000000006,
+      "hhi_aporte": 864.3600000000004,
+      "cuadrante": "Proteger",
+      "accion": "Defender participación y asegurar abasto"
+    },
+    {
+      "nombre_comercial": "CADENA DEMO 02",
+      "ventas_junio": 1696711798.8400009,
+      "ventas_julio": 1812088201.1599991,
+      "puntos": 7,
+      "puntos_activos": 5,
+      "puntos_julio": 4,
+      "skus": 94,
+      "categorias": 11,
+      "dias_con_venta": 24,
+      "ventas_total": 3508800000.0,
+      "var_pct": 6.799999999933881,
+      "share_pct": 25.79999999999999,
+      "venta_por_punto_activo": 877200000.0,
+      "rank_ventas": 2,
+      "rank_var": 5,
+      "crecimiento_abs": 115376402.31999826,
+      "gap_recuperacion": 0.0,
+      "dias_promedio_cliente": 9.25,
+      "skus_promedio_cliente": 45.0,
+      "ticket_promedio_cliente": 875654221.385,
+      "puntos_con_facturacion": 4,
+      "share_acumulado": 55.199999999999996,
+      "hhi_aporte": 665.6399999999995,
+      "cuadrante": "Proteger",
+      "accion": "Defender participación y asegurar abasto"
+    },
+    {
+      "nombre_comercial": "CADENA DEMO 03",
+      "ventas_junio": 1386666666.670004,
+      "ventas_julio": 1088533333.3299975,
+      "puntos": 108,
+      "puntos_activos": 61,
+      "puntos_julio": 54,
+      "skus": 133,
+      "categorias": 11,
+      "dias_con_venta": 60,
+      "ventas_total": 2475200000.0000014,
+      "var_pct": -21.500000000429488,
+      "share_pct": 18.200000000000003,
+      "venta_por_punto_activo": 45837037.03703707,
+      "rank_ventas": 3,
+      "rank_var": 10,
+      "crecimiento_abs": -298133333.34000635,
+      "gap_recuperacion": 298133333.34000635,
+      "dias_promedio_cliente": 11.61111111111111,
+      "skus_promedio_cliente": 29.074074074074073,
+      "ticket_promedio_cliente": 45792484.7774074,
+      "puntos_con_facturacion": 54,
+      "share_acumulado": 73.4,
+      "hhi_aporte": 331.2400000000001,
+      "cuadrante": "Recuperar",
+      "accion": "Plan de recuperación comercial (60 días)"
+    },
+    {
+      "nombre_comercial": "CADENA DEMO 04",
+      "ventas_junio": 586540284.3600007,
+      "ventas_julio": 651059715.6400006,
+      "puntos": 18,
+      "puntos_activos": 16,
+      "puntos_julio": 15,
+      "skus": 102,
+      "categorias": 11,
+      "dias_con_venta": 50,
+      "ventas_total": 1237600000.0000014,
+      "var_pct": 11.000000000068155,
+      "share_pct": 9.100000000000007,
+      "venta_por_punto_activo": 82506666.66666676,
+      "rank_ventas": 4,
+      "rank_var": 3,
+      "crecimiento_abs": 64519431.27999985,
+      "gap_recuperacion": 0.0,
+      "dias_promedio_cliente": 8.2,
+      "skus_promedio_cliente": 34.333333333333336,
+      "ticket_promedio_cliente": 82447765.674,
+      "puntos_con_facturacion": 15,
+      "share_acumulado": 82.50000000000001,
+      "hhi_aporte": 82.81000000000012,
+      "cuadrante": "Proteger",
+      "accion": "Defender participación y asegurar abasto"
+    },
+    {
+      "nombre_comercial": "CADENA DEMO 05",
+      "ventas_junio": 493144475.91999936,
+      "ventas_julio": 377255524.0800001,
+      "puntos": 4,
+      "puntos_activos": 2,
+      "puntos_julio": 1,
+      "skus": 71,
+      "categorias": 11,
+      "dias_con_venta": 27,
+      "ventas_total": 870399999.9999995,
+      "var_pct": -23.49999999975655,
+      "share_pct": 6.399999999999993,
+      "venta_por_punto_activo": 870399999.9999995,
+      "rank_ventas": 5,
+      "rank_var": 11,
+      "crecimiento_abs": -115888951.83999926,
+      "gap_recuperacion": 115888951.83999926,
+      "dias_promedio_cliente": 17.0,
+      "skus_promedio_cliente": 50.0,
+      "ticket_promedio_cliente": 853910294.6700001,
+      "puntos_con_facturacion": 1,
+      "share_acumulado": 88.9,
+      "hhi_aporte": 40.959999999999916,
+      "cuadrante": "Recuperar",
+      "accion": "Plan de recuperación comercial (60 días)"
+    },
+    {
+      "nombre_comercial": "CADENA DEMO 06",
+      "ventas_junio": 328275862.07000023,
+      "ventas_julio": 338124137.92999977,
+      "puntos": 24,
+      "puntos_activos": 22,
+      "puntos_julio": 21,
+      "skus": 96,
+      "categorias": 11,
+      "dias_con_venta": 50,
+      "ventas_total": 666400000.0,
+      "var_pct": 2.999999999360159,
+      "share_pct": 4.899999999999998,
+      "venta_por_punto_activo": 31733333.333333332,
+      "rank_ventas": 6,
+      "rank_var": 7,
+      "crecimiento_abs": 9848275.859999537,
+      "gap_recuperacion": 0.0,
+      "dias_promedio_cliente": 8.0,
+      "skus_promedio_cliente": 19.142857142857142,
+      "ticket_promedio_cliente": 31706575.024761904,
+      "puntos_con_facturacion": 21,
+      "share_acumulado": 93.80000000000001,
+      "hhi_aporte": 24.009999999999977,
+      "cuadrante": "Proteger",
+      "accion": "Defender participación y asegurar abasto"
+    },
+    {
+      "nombre_comercial": "CADENA DEMO 07",
+      "ventas_junio": 140799999.99999997,
+      "ventas_julio": 158399999.99999994,
+      "puntos": 72,
+      "puntos_activos": 2,
+      "puntos_julio": 2,
+      "skus": 53,
+      "categorias": 10,
+      "dias_con_venta": 46,
+      "ventas_total": 299199999.9999999,
+      "var_pct": 12.499999999999979,
+      "share_pct": 2.199999999999998,
+      "venta_por_punto_activo": 149599999.99999994,
+      "rank_ventas": 7,
+      "rank_var": 2,
+      "crecimiento_abs": 17599999.99999997,
+      "gap_recuperacion": 0.0,
+      "dias_promedio_cliente": 7.0,
+      "skus_promedio_cliente": 10.0,
+      "ticket_promedio_cliente": 150687359.25500003,
+      "puntos_con_facturacion": 2,
+      "share_acumulado": 96.00000000000001,
+      "hhi_aporte": 4.839999999999991,
+      "cuadrante": "Desarrollar",
+      "accion": "Escalar surtido y frecuencia"
+    },
+    {
+      "nombre_comercial": "CADENA DEMO 08",
+      "ventas_junio": 98313253.01,
+      "ventas_julio": 105686746.98999996,
+      "puntos": 2,
+      "puntos_activos": 2,
+      "puntos_julio": 2,
+      "skus": 24,
+      "categorias": 9,
+      "dias_con_venta": 17,
+      "ventas_total": 203999999.99999997,
+      "var_pct": 7.500000004322871,
+      "share_pct": 1.4999999999999991,
+      "venta_por_punto_activo": 101999999.99999999,
+      "rank_ventas": 8,
+      "rank_var": 4,
+      "crecimiento_abs": 7373493.9799999595,
+      "gap_recuperacion": 0.0,
+      "dias_promedio_cliente": 9.5,
+      "skus_promedio_cliente": 14.0,
+      "ticket_promedio_cliente": 101999999.99999997,
+      "puntos_con_facturacion": 2,
+      "share_acumulado": 97.50000000000001,
+      "hhi_aporte": 2.2499999999999973,
+      "cuadrante": "Desarrollar",
+      "accion": "Escalar surtido y frecuencia"
+    },
+    {
+      "nombre_comercial": "CADENA DEMO 09",
+      "ventas_junio": 84559585.49000007,
+      "ventas_julio": 78640414.51,
+      "puntos": 18,
+      "puntos_activos": 12,
+      "puntos_julio": 11,
+      "skus": 78,
+      "categorias": 11,
+      "dias_con_venta": 52,
+      "ventas_total": 163200000.00000006,
+      "var_pct": -6.999999994914896,
+      "share_pct": 1.2,
+      "venta_por_punto_activo": 14836363.636363642,
+      "rank_ventas": 9,
+      "rank_var": 9,
+      "crecimiento_abs": -5919170.980000064,
+      "gap_recuperacion": 5919170.980000064,
+      "dias_promedio_cliente": 8.454545454545455,
+      "skus_promedio_cliente": 17.636363636363637,
+      "ticket_promedio_cliente": 14479716.44181818,
+      "puntos_con_facturacion": 11,
+      "share_acumulado": 98.70000000000002,
+      "hhi_aporte": 1.44,
+      "cuadrante": "Revisar",
+      "accion": "Validar continuidad / rentabilidad"
+    },
+    {
+      "nombre_comercial": "CADENA DEMO 10",
+      "ventas_junio": 46297872.34000001,
+      "ventas_julio": 62502127.66,
+      "puntos": 3,
+      "puntos_activos": 1,
+      "puntos_julio": 1,
+      "skus": 16,
+      "categorias": 5,
+      "dias_con_venta": 9,
+      "ventas_total": 108800000.0,
+      "var_pct": 35.00000000215988,
+      "share_pct": 0.7999999999999997,
+      "venta_por_punto_activo": 108800000.0,
+      "rank_ventas": 10,
+      "rank_var": 1,
+      "crecimiento_abs": 16204255.319999985,
+      "gap_recuperacion": 0.0,
+      "dias_promedio_cliente": 7.0,
+      "skus_promedio_cliente": 15.0,
+      "ticket_promedio_cliente": 108843944.02000004,
+      "puntos_con_facturacion": 1,
+      "share_acumulado": 99.50000000000001,
+      "hhi_aporte": 0.6399999999999996,
+      "cuadrante": "Desarrollar",
+      "accion": "Escalar surtido y frecuencia"
+    },
+    {
+      "nombre_comercial": "CADENA DEMO 11",
+      "ventas_junio": 34693877.55000001,
+      "ventas_julio": 33306122.449999984,
+      "puntos": 10,
+      "puntos_activos": 6,
+      "puntos_julio": 6,
+      "skus": 47,
+      "categorias": 10,
+      "dias_con_venta": 35,
+      "ventas_total": 68000000.0,
+      "var_pct": -3.9999999942353703,
+      "share_pct": 0.4999999999999998,
+      "venta_por_punto_activo": 11333333.333333334,
+      "rank_ventas": 11,
+      "rank_var": 8,
+      "crecimiento_abs": -1387755.1000000276,
+      "gap_recuperacion": 1387755.1000000276,
+      "dias_promedio_cliente": 7.666666666666667,
+      "skus_promedio_cliente": 13.666666666666666,
+      "ticket_promedio_cliente": 11356257.868333332,
+      "puntos_con_facturacion": 6,
+      "share_acumulado": 100.00000000000003,
+      "hhi_aporte": 0.24999999999999978,
+      "cuadrante": "Revisar",
+      "accion": "Validar continuidad / rentabilidad"
+    }
+  ],
+  "top_oportunidades": [
+    {
+      "cliente": "PUNTO DEMO 02 002",
+      "nombre_comercial": "CADENA DEMO 02",
+      "ventas_total": 1622067474.7500002,
+      "var_pct": 9.99606523255714,
+      "dias_activos": 8,
+      "skus": 41,
+      "recuperacion": 0.0,
+      "brecha_cobertura": 202758434.34375003,
+      "brecha_surtido": 158250485.34146345,
+      "oportunidad_estimada": 361008919.68521345,
+      "prioridad": "Alta",
+      "accion_sugerida": "Aumentar frecuencia de pedido"
+    },
+    {
+      "cliente": "PUNTO DEMO 01 007",
+      "nombre_comercial": "CADENA DEMO 01",
+      "ventas_total": 429514569.03999966,
+      "var_pct": 6.7628103812248375,
+      "dias_activos": 9,
+      "skus": 46,
+      "recuperacion": 0.0,
+      "brecha_cobertura": 119309602.51111102,
+      "brecha_surtido": 32680456.339999974,
+      "oportunidad_estimada": 151990058.851111,
+      "prioridad": "Alta",
+      "accion_sugerida": "Aumentar frecuencia de pedido"
+    },
+    {
+      "cliente": "PLATAFORMA DEMO 03",
+      "nombre_comercial": "CADENA DEMO 03",
+      "ventas_total": 939677556.5899994,
+      "var_pct": -27.536362361048393,
+      "dias_activos": 22,
+      "skus": 82,
+      "recuperacion": 150033375.4699996,
+      "brecha_cobertura": 0.0,
+      "brecha_surtido": 0.0,
+      "oportunidad_estimada": 150033375.4699996,
+      "prioridad": "Alta",
+      "accion_sugerida": "Plan de recuperación comercial"
+    },
+    {
+      "cliente": "CENTRO DEMO 05",
+      "nombre_comercial": "CADENA DEMO 05",
+      "ventas_total": 853910294.6700001,
+      "var_pct": -20.853509215267906,
+      "dias_activos": 17,
+      "skus": 50,
+      "recuperacion": 99399246.50999969,
+      "brecha_cobertura": 0.0,
+      "brecha_surtido": 0.0,
+      "oportunidad_estimada": 99399246.50999969,
+      "prioridad": "Alta",
+      "accion_sugerida": "Plan de recuperación comercial"
+    },
+    {
+      "cliente": "PUNTO DEMO 04 003",
+      "nombre_comercial": "CADENA DEMO 04",
+      "ventas_total": 97720049.97999997,
+      "var_pct": 4.22026862646836,
+      "dias_activos": 5,
+      "skus": 24,
+      "recuperacion": 0.0,
+      "brecha_cobertura": 58632029.98799999,
+      "brecha_surtido": 30537515.61874999,
+      "oportunidad_estimada": 89169545.60674998,
+      "prioridad": "Alta",
+      "accion_sugerida": "Aumentar frecuencia de pedido"
+    },
+    {
+      "cliente": "PUNTO DEMO 01 010",
+      "nombre_comercial": "CADENA DEMO 01",
+      "ventas_total": 556542642.2200001,
+      "var_pct": -1.8787886178120106,
+      "dias_activos": 13,
+      "skus": 44,
+      "recuperacion": 5277708.400000036,
+      "brecha_cobertura": 0.0,
+      "brecha_surtido": 69567830.27750002,
+      "oportunidad_estimada": 74845538.67750005,
+      "prioridad": "Alta",
+      "accion_sugerida": "Ampliar surtido"
+    },
+    {
+      "cliente": "PUNTO DEMO 01 009",
+      "nombre_comercial": "CADENA DEMO 01",
+      "ventas_total": 313295349.3399999,
+      "var_pct": 4.6033126408045355,
+      "dias_activos": 12,
+      "skus": 42,
+      "recuperacion": 0.0,
+      "brecha_cobertura": 0.0,
+      "brecha_surtido": 55945598.09642856,
+      "oportunidad_estimada": 55945598.09642856,
+      "prioridad": "Alta",
+      "accion_sugerida": "Ampliar surtido"
+    },
+    {
+      "cliente": "PUNTO DEMO 01 005",
+      "nombre_comercial": "CADENA DEMO 01",
+      "ventas_total": 153307371.34,
+      "var_pct": 11.225823927788237,
+      "dias_activos": 16,
+      "skus": 39,
+      "recuperacion": 0.0,
+      "brecha_cobertura": 0.0,
+      "brecha_surtido": 41275061.51461539,
+      "oportunidad_estimada": 41275061.51461539,
+      "prioridad": "Alta",
+      "accion_sugerida": "Ampliar surtido"
+    },
+    {
+      "cliente": "PUNTO DEMO 03 033",
+      "nombre_comercial": "CADENA DEMO 03",
+      "ventas_total": 268351010.06,
+      "var_pct": -25.5954403857075,
+      "dias_activos": 11,
+      "skus": 49,
+      "recuperacion": 39382928.38000001,
+      "brecha_cobertura": 0.0,
+      "brecha_surtido": 0.0,
+      "oportunidad_estimada": 39382928.38000001,
+      "prioridad": "Alta",
+      "accion_sugerida": "Plan de recuperación comercial"
+    },
+    {
+      "cliente": "PUNTO DEMO 06 019",
+      "nombre_comercial": "CADENA DEMO 06",
+      "ventas_total": 84101487.94,
+      "var_pct": 12.12802447388448,
+      "dias_activos": 8,
+      "skus": 12,
+      "recuperacion": 0.0,
+      "brecha_cobertura": 0.0,
+      "brecha_surtido": 38546515.30583333,
+      "oportunidad_estimada": 38546515.30583333,
+      "prioridad": "Alta",
+      "accion_sugerida": "Ampliar surtido"
+    },
+    {
+      "cliente": "PUNTO DEMO 06 014",
+      "nombre_comercial": "CADENA DEMO 06",
+      "ventas_total": 63200458.43999998,
+      "var_pct": -4.705814483250903,
+      "dias_activos": 8,
+      "skus": 12,
+      "recuperacion": 1522880.1199999973,
+      "brecha_cobertura": 0.0,
+      "brecha_surtido": 28966876.78499999,
+      "oportunidad_estimada": 30489756.904999986,
+      "prioridad": "Media",
+      "accion_sugerida": "Ampliar surtido"
+    },
+    {
+      "cliente": "PUNTO DEMO 01 011",
+      "nombre_comercial": "CADENA DEMO 01",
+      "ventas_total": 195373164.10000008,
+      "var_pct": 0.7373366036192541,
+      "dias_activos": 10,
+      "skus": 57,
+      "recuperacion": 0.0,
+      "brecha_cobertura": 29305974.61500001,
+      "brecha_surtido": 0.0,
+      "oportunidad_estimada": 29305974.61500001,
+      "prioridad": "Media",
+      "accion_sugerida": "Aumentar frecuencia de pedido"
+    },
+    {
+      "cliente": "PUNTO DEMO 01 006",
+      "nombre_comercial": "CADENA DEMO 01",
+      "ventas_total": 306567476.4499998,
+      "var_pct": -7.8744263128002085,
+      "dias_activos": 11,
+      "skus": 59,
+      "recuperacion": 12564922.810000032,
+      "brecha_cobertura": 13934885.293181809,
+      "brecha_surtido": 0.0,
+      "oportunidad_estimada": 26499808.10318184,
+      "prioridad": "Media",
+      "accion_sugerida": "Monitorear"
+    },
+    {
+      "cliente": "PUNTO DEMO 08 002",
+      "nombre_comercial": "CADENA DEMO 08",
+      "ventas_total": 69685005.52,
+      "var_pct": 3.9732751528519294,
+      "dias_activos": 8,
+      "skus": 12,
+      "recuperacion": 0.0,
+      "brecha_cobertura": 13065938.535,
+      "brecha_surtido": 11614167.586666666,
+      "oportunidad_estimada": 24680106.121666666,
+      "prioridad": "Media",
+      "accion_sugerida": "Monitorear"
+    },
+    {
+      "cliente": "PUNTO DEMO 04 014",
+      "nombre_comercial": "CADENA DEMO 04",
+      "ventas_total": 178886581.45,
+      "var_pct": 11.364859691523632,
+      "dias_activos": 10,
+      "skus": 28,
+      "recuperacion": 0.0,
+      "brecha_cobertura": 0.0,
+      "brecha_surtido": 22360822.68125,
+      "oportunidad_estimada": 22360822.68125,
+      "prioridad": "Media",
+      "accion_sugerida": "Ampliar surtido"
+    }
+  ],
+  "perdidos": [
+    {
+      "cliente": "PUNTO DEMO 05 L 001",
+      "nombre_comercial": "CADENA DEMO 05",
+      "bruto_junio": 16566687.939999992
+    },
+    {
+      "cliente": "PUNTO DEMO 02 L 001",
+      "nombre_comercial": "CADENA DEMO 02",
+      "bruto_junio": 6230821.489999997
+    },
+    {
+      "cliente": "PUNTO DEMO 01 L 001",
+      "nombre_comercial": "CADENA DEMO 01",
+      "bruto_junio": 5019920.940000001
+    },
+    {
+      "cliente": "PUNTO DEMO 09 L 001",
+      "nombre_comercial": "CADENA DEMO 09",
+      "bruto_junio": 4372584.559999999
+    },
+    {
+      "cliente": "PUNTO DEMO 04 L 001",
+      "nombre_comercial": "CADENA DEMO 04",
+      "bruto_junio": 930286.8599999998
+    },
+    {
+      "cliente": "PUNTO DEMO 03 L 003",
+      "nombre_comercial": "CADENA DEMO 03",
+      "bruto_junio": 919048.7700000001
+    },
+    {
+      "cliente": "PUNTO DEMO 06 L 001",
+      "nombre_comercial": "CADENA DEMO 06",
+      "bruto_junio": 606112.7399999999
+    },
+    {
+      "cliente": "PUNTO DEMO 03 L 002",
+      "nombre_comercial": "CADENA DEMO 03",
+      "bruto_junio": 548536.8200000001
+    },
+    {
+      "cliente": "PUNTO DEMO 03 L 001",
+      "nombre_comercial": "CADENA DEMO 03",
+      "bruto_junio": 514807.14000000025
+    },
+    {
+      "cliente": "PUNTO DEMO 03 L 004",
+      "nombre_comercial": "CADENA DEMO 03",
+      "bruto_junio": 513653.38
+    }
+  ],
+  "nuevos": [
+    {
+      "cliente": "PUNTO DEMO 01 N 001",
+      "nombre_comercial": "CADENA DEMO 01",
+      "bruto_julio": 5919051.660000005
+    },
+    {
+      "cliente": "PUNTO DEMO 03 N 004",
+      "nombre_comercial": "CADENA DEMO 03",
+      "bruto_julio": 1464638.6999999997
+    },
+    {
+      "cliente": "PUNTO DEMO 03 N 001",
+      "nombre_comercial": "CADENA DEMO 03",
+      "bruto_julio": 863752.4400000004
+    },
+    {
+      "cliente": "PUNTO DEMO 03 N 005",
+      "nombre_comercial": "CADENA DEMO 03",
+      "bruto_julio": 799726.9500000001
+    },
+    {
+      "cliente": "PUNTO DEMO 11 N 001",
+      "nombre_comercial": "CADENA DEMO 11",
+      "bruto_julio": 798001.8500000001
+    },
+    {
+      "cliente": "PUNTO DEMO 04 N 001",
+      "nombre_comercial": "CADENA DEMO 04",
+      "bruto_julio": 764042.5900000001
+    },
+    {
+      "cliente": "PUNTO DEMO 03 N 003",
+      "nombre_comercial": "CADENA DEMO 03",
+      "bruto_julio": 520575.61
+    },
+    {
+      "cliente": "PUNTO DEMO 06 N 001",
+      "nombre_comercial": "CADENA DEMO 06",
+      "bruto_julio": 329977.52999999997
+    },
+    {
+      "cliente": "PUNTO DEMO 03 N 002",
+      "nombre_comercial": "CADENA DEMO 03",
+      "bruto_julio": 277309.98000000004
+    },
+    {
+      "cliente": "PUNTO DEMO 09 N 001",
+      "nombre_comercial": "CADENA DEMO 09",
+      "bruto_julio": 210590.63
+    }
+  ],
+  "top_skus": [
+    {
+      "material_cod": "SKU0001",
+      "material": "HARINA DE MAIZ BLANCA 1000 G",
+      "categoria": "HARINA DE MAIZ",
+      "ventas_total": 2081859801.1700027,
+      "var_pct": 1.0431386235438156,
+      "share_pct": 15.307792655661775,
+      "clientes": 160
+    },
+    {
+      "material_cod": "SKU0017",
+      "material": "AVENA EN HOJUELAS 1100 G",
+      "categoria": "AVENAS",
+      "ventas_total": 1212484349.3299994,
+      "var_pct": -1.2063277794295058,
+      "share_pct": 8.915326098014695,
+      "clientes": 139
+    },
+    {
+      "material_cod": "SKU0077",
+      "material": "PANQUEQUE TRADICIONAL 600 G",
+      "categoria": "OTROS DESAYUNOS",
+      "ventas_total": 1031449740.2999991,
+      "var_pct": -1.4422186679289295,
+      "share_pct": 7.584189266911753,
+      "clientes": 127
+    },
+    {
+      "material_cod": "SKU0044",
+      "material": "ALIMENTO PERRO ADULTO 1100 G",
+      "categoria": "PERROS",
+      "ventas_total": 945204936.7600007,
+      "var_pct": -15.73934009603345,
+      "share_pct": 6.950036299705883,
+      "clientes": 130
+    },
+    {
+      "material_cod": "SKU0086",
+      "material": "ALIMENTO GATO ADULTO 1100 G",
+      "categoria": "GATOS",
+      "ventas_total": 873104503.4699998,
+      "var_pct": -6.219017023980189,
+      "share_pct": 6.419886054926466,
+      "clientes": 131
+    },
+    {
+      "material_cod": "SKU0018",
+      "material": "AVENA INSTANTANEA 1100 G",
+      "categoria": "AVENAS",
+      "ventas_total": 655700643.3700004,
+      "var_pct": -4.7725596735500915,
+      "share_pct": 4.821328260073529,
+      "clientes": 118
+    },
+    {
+      "material_cod": "SKU0105",
+      "material": "MEZCLA DULCE PARA PANQUEQUE 850 G",
+      "categoria": "MEZCLAS",
+      "ventas_total": 579891502.3800001,
+      "var_pct": 1.8378558578727944,
+      "share_pct": 4.263908105735292,
+      "clientes": 113
+    },
+    {
+      "material_cod": "SKU0045",
+      "material": "ALIMENTO PERRO CACHORRO 1100 G",
+      "categoria": "PERROS",
+      "ventas_total": 436494323.6699998,
+      "var_pct": -15.269664816103646,
+      "share_pct": 3.2095170858088204,
+      "clientes": 99
+    },
+    {
+      "material_cod": "SKU0087",
+      "material": "ALIMENTO GATICO 1100 G",
+      "categoria": "GATOS",
+      "ventas_total": 377399004.3100001,
+      "var_pct": -5.003386343171023,
+      "share_pct": 2.7749926787499994,
+      "clientes": 95
+    },
+    {
+      "material_cod": "SKU0078",
+      "material": "PANQUEQUE SIN HUEVO 600 G",
+      "categoria": "OTROS DESAYUNOS",
+      "ventas_total": 372548396.43000025,
+      "var_pct": -11.233977624644808,
+      "share_pct": 2.7393264443382357,
+      "clientes": 96
+    }
+  ],
+  "categorias": [
+    {
+      "categoria": "AVENAS",
+      "ventas_total": 3026618105.679997,
+      "var_pct": -2.6360026402685643,
+      "share_pct": 22.254544894705855,
+      "skus": 27,
+      "clientes": 171
+    },
+    {
+      "categoria": "HARINA DE MAIZ",
+      "ventas_total": 2883719872.730005,
+      "var_pct": 2.363235805139663,
+      "share_pct": 21.20382259360297,
+      "skus": 16,
+      "clientes": 174
+    },
+    {
+      "categoria": "PERROS",
+      "ventas_total": 2079639891.689999,
+      "var_pct": -19.563695641649335,
+      "share_pct": 15.291469791838225,
+      "skus": 33,
+      "clientes": 164
+    },
+    {
+      "categoria": "OTROS DESAYUNOS",
+      "ventas_total": 2057242277.690001,
+      "var_pct": -1.4526105420943125,
+      "share_pct": 15.126781453602945,
+      "skus": 9,
+      "clientes": 157
+    },
+    {
+      "categoria": "GATOS",
+      "ventas_total": 1814700710.6300018,
+      "var_pct": -7.580512090363145,
+      "share_pct": 13.343387578161774,
+      "skus": 19,
+      "clientes": 161
+    },
+    {
+      "categoria": "MEZCLAS",
+      "ventas_total": 804384921.2499993,
+      "var_pct": -3.2576443216157047,
+      "share_pct": 5.91459500919117,
+      "skus": 2,
+      "clientes": 124
+    },
+    {
+      "categoria": "ARENA SANITARIA GATOS",
+      "ventas_total": 302164447.1700003,
+      "var_pct": 25.49211434144951,
+      "share_pct": 2.2217974056617664,
+      "skus": 3,
+      "clientes": 96
+    },
+    {
+      "categoria": "ATUNES",
+      "ventas_total": 255565002.39999992,
+      "var_pct": 748.6137750933741,
+      "share_pct": 1.8791544294117637,
+      "skus": 5,
+      "clientes": 72
+    },
+    {
+      "categoria": "MODIFICADORES LACTEOS AVENAS",
+      "ventas_total": 165669779.48999995,
+      "var_pct": -12.256852600598867,
+      "share_pct": 1.218160143308823,
+      "skus": 7,
+      "clientes": 92
+    },
+    {
+      "categoria": "CEREALES LISTOS",
+      "ventas_total": 147883377.36,
+      "var_pct": -22.724089003393587,
+      "share_pct": 1.0873777747058821,
+      "skus": 10,
+      "clientes": 93
+    },
+    {
+      "categoria": "CEREALES INFANTILES",
+      "ventas_total": 62411613.90999998,
+      "var_pct": -4.446456347291294,
+      "share_pct": 0.45890892580882325,
+      "skus": 4,
+      "clientes": 49
+    }
+  ],
+  "dias": [
+    {
+      "dia_semana": "Lunes",
+      "ventas_total": 1239315151.619999,
+      "promedio_no_festivo": 122552334.66833325,
+      "share_pct": 9.112611408970581,
+      "ventas_ex_c2": 605361076.5300006,
+      "promedio_ex_c2": 100893512.7550001,
+      "share_ex_c2_pct": 6.337791040111422
+    },
+    {
+      "dia_semana": "Martes",
+      "ventas_total": 2313547226.8300033,
+      "promedio_no_festivo": 257060802.98111147,
+      "share_pct": 17.01137666786767,
+      "ventas_ex_c2": 2312866578.710004,
+      "promedio_ex_c2": 256985175.41222265,
+      "share_ex_c2_pct": 24.214416234927807
+    },
+    {
+      "dia_semana": "Miércoles",
+      "ventas_total": 2193711709.209996,
+      "promedio_no_festivo": 243745745.46777737,
+      "share_pct": 16.130233155955857,
+      "ventas_ex_c2": 2143851418.2499971,
+      "promedio_ex_c2": 238205713.13888857,
+      "share_ex_c2_pct": 22.444922273164412
+    },
+    {
+      "dia_semana": "Jueves",
+      "ventas_total": 1622833957.7700026,
+      "promedio_no_festivo": 202854244.72125033,
+      "share_pct": 11.932602630661785,
+      "ventas_ex_c2": 1385211211.0500002,
+      "promedio_ex_c2": 173151401.38125002,
+      "share_ex_c2_pct": 14.502384679863875
+    },
+    {
+      "dia_semana": "Viernes",
+      "ventas_total": 4290468672.9599996,
+      "promedio_no_festivo": 536308584.11999995,
+      "share_pct": 31.547563771764704,
+      "ventas_ex_c2": 2090388691.9800038,
+      "promedio_ex_c2": 261298586.49750048,
+      "share_ex_c2_pct": 21.885197506127625
+    },
+    {
+      "dia_semana": "Sábado",
+      "ventas_total": 1458386851.7699997,
+      "promedio_no_festivo": 177850482.70499995,
+      "share_pct": 10.72343273360294,
+      "ventas_ex_c2": 810116127.6900008,
+      "promedio_ex_c2": 101264515.9612501,
+      "share_ex_c2_pct": 8.481461617839908
+    },
+    {
+      "dia_semana": "Domingo",
+      "ventas_total": 481736429.8400003,
+      "promedio_no_festivo": 53526269.98222225,
+      "share_pct": 3.5421796311764724,
+      "ventas_ex_c2": 203814797.39000002,
+      "promedio_ex_c2": 22646088.59888889,
+      "share_ex_c2_pct": 2.1338266479649537
+    }
+  ],
+  "semanal": [
+    {
+      "fecha": "2024-05-27",
+      "ventas": 87762283.52000001,
+      "dias": 2,
+      "promedio_dia": 43881141.760000005
+    },
+    {
+      "fecha": "2024-06-03",
+      "ventas": 1524318971.7899997,
+      "dias": 7,
+      "promedio_dia": 217759853.1128571
+    },
+    {
+      "fecha": "2024-06-10",
+      "ventas": 1707442870.099999,
+      "dias": 7,
+      "promedio_dia": 243920410.01428556
+    },
+    {
+      "fecha": "2024-06-17",
+      "ventas": 1423720223.04,
+      "dias": 7,
+      "promedio_dia": 203388603.29142857
+    },
+    {
+      "fecha": "2024-06-24",
+      "ventas": 2120475863.2299995,
+      "dias": 7,
+      "promedio_dia": 302925123.3185714
+    },
+    {
+      "fecha": "2024-07-01",
+      "ventas": 1988389479.71,
+      "dias": 7,
+      "promedio_dia": 284055639.95857143
+    },
+    {
+      "fecha": "2024-07-08",
+      "ventas": 1350171371.3700004,
+      "dias": 7,
+      "promedio_dia": 192881624.48142862
+    },
+    {
+      "fecha": "2024-07-15",
+      "ventas": 1068118766.2700005,
+      "dias": 7,
+      "promedio_dia": 152588395.18142864
+    },
+    {
+      "fecha": "2024-07-22",
+      "ventas": 1586018562.6600003,
+      "dias": 7,
+      "promedio_dia": 226574080.38000005
+    },
+    {
+      "fecha": "2024-07-29",
+      "ventas": 743581608.3100001,
+      "dias": 3,
+      "promedio_dia": 247860536.10333335
+    }
+  ]
+}

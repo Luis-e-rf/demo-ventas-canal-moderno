@@ -1,0 +1,96 @@
+/// Clientes del Canal Moderno con estado, prioridad y oportunidad estimada.
+table Clientes
+	lineageTag: 9e0cd112-2681-4be7-90d5-1c7a47f3d980
+
+	/// Pipeline comercial: clientes Alta, Media, perdidos por reactivar y nuevos por desarrollar.
+	measure 'Oportunidad Identificada' = CALCULATE ( SUM ( Clientes[oportunidad_estimada] ), Clientes[prioridad] IN { "Alta", "Media", "Reactivar", "Desarrollar" } )
+		formatString: $ #,##0
+		displayFolder: 03 Análisis
+		lineageTag: cfb8e593-3342-4380-9d42-50269396887d
+
+	measure 'Clientes Prioridad Alta' = CALCULATE ( COUNTROWS ( Clientes ), Clientes[prioridad] = "Alta" )
+		formatString: #,##0
+		displayFolder: 03 Análisis
+		lineageTag: 6f0421a1-5362-4621-a181-8967b2b4f415
+
+	/// Tarjeta: pipeline sin abreviaturas.
+	measure 'Pipeline comercial' = "$" & FORMAT ( [Oportunidad Identificada], "#,##0", "es-CO" )
+		displayFolder: 04 Presentación
+		lineageTag: 2c15af0e-6b56-44be-9450-c15d7df5d3a1
+
+	column cliente_cod
+		dataType: string
+		lineageTag: f526f596-05fd-4928-bc9b-b47c522c34f2
+		summarizeBy: none
+		sourceColumn: cliente_cod
+
+	column cliente
+		dataType: string
+		lineageTag: 9dcea060-7dde-4d44-929b-c7b985b2cc9a
+		summarizeBy: none
+		sourceColumn: cliente
+
+	column nombre_comercial
+		dataType: string
+		lineageTag: 7ea4f2a4-863c-4be9-88cc-326da7a4ea3b
+		summarizeBy: none
+		sourceColumn: nombre_comercial
+
+	column estado
+		dataType: string
+		lineageTag: e3987ab8-81bf-479f-8325-89eb895cd75d
+		summarizeBy: none
+		sourceColumn: estado
+
+	column prioridad
+		dataType: string
+		lineageTag: 7ac1b6e7-ed52-4cad-912b-9d8673f74bab
+		summarizeBy: none
+		sourceColumn: prioridad
+
+	column dias_activos
+		dataType: int64
+		lineageTag: 8e6640de-64e5-4dee-bed8-b88fe6939194
+		summarizeBy: sum
+		sourceColumn: dias_activos
+
+	column skus
+		dataType: int64
+		lineageTag: 39c4c295-84d0-42fa-aee7-65b5e8ff1719
+		summarizeBy: sum
+		sourceColumn: skus
+
+	column ventas_total
+		dataType: int64
+		formatString: 0
+		lineageTag: 51da111d-d422-4e49-8385-f5072b942c4d
+		summarizeBy: none
+		sourceColumn: ventas_total
+
+		annotation SummarizationSetBy = Automatic
+
+	column oportunidad_estimada
+		dataType: int64
+		formatString: 0
+		lineageTag: 296eb796-93d3-4bac-8b6b-57fe4de5d9d6
+		summarizeBy: none
+		sourceColumn: oportunidad_estimada
+
+		annotation SummarizationSetBy = Automatic
+
+	column accion_sugerida
+		dataType: string
+		lineageTag: 87649ae0-e622-46bd-8cd1-30a67909217f
+		summarizeBy: none
+		sourceColumn: accion_sugerida
+
+	partition Clientes = m
+		mode: import
+		source =
+				let
+				    Origen = Csv.Document(File.Contents(RutaDatos & "/clientes.csv"),[Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Encabezados = Table.PromoteHeaders(Origen, [PromoteAllScalars=true]),
+				    Tipos = Table.TransformColumnTypes(Encabezados,{{"dias_activos", Int64.Type},{"skus", Int64.Type},{"ventas_total", Int64.Type},{"oportunidad_estimada", Int64.Type}})
+				in
+				    Tipos
+

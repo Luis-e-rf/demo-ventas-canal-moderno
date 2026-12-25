@@ -1,0 +1,56 @@
+/// Totales de la compañía para calcular participación del canal.
+table Compania
+	lineageTag: b2ebfd45-c330-43f8-9d03-8956cb543862
+
+	column ventas_total
+		dataType: int64
+		formatString: 0
+		lineageTag: f56ab63b-b28e-401f-bd5a-9189e84990d6
+		summarizeBy: sum
+		sourceColumn: ventas_total
+
+	column ventas_junio
+		dataType: int64
+		formatString: 0
+		lineageTag: 6c5ec292-836f-4ffd-be57-4be1ab479917
+		summarizeBy: sum
+		sourceColumn: ventas_junio
+
+	column ventas_julio
+		dataType: int64
+		formatString: 0
+		lineageTag: f413aa58-ce57-42bb-b868-2e917b3d4777
+		summarizeBy: sum
+		sourceColumn: ventas_julio
+
+	column ventas_moderno
+		dataType: int64
+		formatString: 0
+		lineageTag: b915faa3-b21c-42fa-a7f5-cbc4d8114734
+		summarizeBy: sum
+		sourceColumn: ventas_moderno
+
+	column moderno_junio
+		dataType: int64
+		formatString: 0
+		lineageTag: be0b2bd6-4e16-45ed-a679-2738bfb39e6e
+		summarizeBy: sum
+		sourceColumn: moderno_junio
+
+	column moderno_julio
+		dataType: int64
+		formatString: 0
+		lineageTag: 17cc725e-a246-4041-9739-bfffc2369983
+		summarizeBy: sum
+		sourceColumn: moderno_julio
+
+	partition Compania = m
+		mode: import
+		source =
+				let
+				    Origen = Csv.Document(File.Contents(RutaDatos & "/compania.csv"),[Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Encabezados = Table.PromoteHeaders(Origen, [PromoteAllScalars=true]),
+				    Tipos = Table.TransformColumnTypes(Encabezados,{{"ventas_total", Int64.Type},{"ventas_junio", Int64.Type},{"ventas_julio", Int64.Type},{"ventas_moderno", Int64.Type},{"moderno_junio", Int64.Type},{"moderno_julio", Int64.Type}})
+				in
+				    Tipos
+

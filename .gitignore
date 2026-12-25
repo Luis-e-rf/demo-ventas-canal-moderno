@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+env/
+.pytest_cache/
+.mypy_cache/
+
+# macOS / Windows
+.DS_Store
+Thumbs.db
+
+# Artefactos reconstruibles
+data/demo/*.duckdb
+logs/*.log
+
+# Power BI local (no versionar bindings personales)
+**/.pbi/localSettings.json

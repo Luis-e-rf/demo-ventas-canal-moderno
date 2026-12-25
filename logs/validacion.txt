@@ -1,0 +1,25 @@
+==============================================================================
+INGESTA Y VALIDACIÓN — DEMO SINTÉTICA CANAL MODERNO
+==============================================================================
+  ventas_junio_2024.csv                 9,632 filas |   6,863,720,211.68 COP
+  ventas_julio_2024.csv                 8,394 filas |   6,736,279,788.32 COP
+  ventas_otros_junio_2024.csv          24,844 filas |  58,505,043,709.65 COP
+  ventas_otros_julio_2024.csv          24,924 filas |  54,782,257,091.21 COP
+
+CONSOLIDADO: 67,794 filas | 126,887,300,800.86 COP
+Maestra de materiales: 216 SKUs | cobertura de filas: 100.00%
+
+CONTROLES
+  Filas duplicadas exactas:      0
+  Nulos en fecha / ventas:       0 / 0
+  Ventas negativas (devol.):     621
+  Rango de fechas:               01/06/2024 a 31/07/2024
+  Días distintos:                61
+  Clientes distintos:            2,486
+  Materiales distintos:          216
+  Cadenas modernas:              11
+  Canal Moderno:                 18,026 filas | 13,600,000,000.00 COP
+
+Guardado: data/staging/ventas.parquet (67,794 filas)
+RESULTADO: INGESTA OK
+==============================================================================
